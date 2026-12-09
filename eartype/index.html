@@ -157,13 +157,13 @@ const same=(a,b)=>$('strict').checked?a===b:fold(a.toLowerCase())===fold(b.toLow
 const macHow=c=>{const l=c.toLowerCase();const m={'ñ':'⌥N, затем N','ç':'⌥C','ß':'⌥S','œ':'⌥Q'};if(m[l])return m[l];const dk={'⌥E':'áéíóú','⌥`':'àèìòù','⌥U':'äëïöü','⌥I':'âêîôû'};for(const[k,v]of Object.entries(dk))if(v.includes(l))return k+', затем '+fold(l).toUpperCase();return ''};
 
 /* ---------- speech (browser / macOS voices) ---------- */
-const SY=window.speechSynthesis;let VO=[],tok=0,fbA=null,AUD=null,recBad=false;
+const SY=window.speechSynthesis;let VO=[],tok=0,fbA=null,AUD=null,recBad=false;const BUN={};
 const REC={en:[['sonia','Соня · британский'],['guy','Гай · американский']],es:[['elvira','Эльвира · женский'],['alvaro','Альваро · мужской']],fr:[['denise','Дениз · женский'],['henri','Анри · мужской']],de:[['katja','Катя · женский'],['conrad','Конрад · мужской']],it:[['elsa','Эльза · женский'],['diego','Диего · мужской']],ru:[['svetlana','Светлана · женский'],['dmitry','Дмитрий · мужской']]};
 function rank(v){let s=0;const n=v.name;if(/premium|enhanced|улучш/i.test(n))s+=50;if(/natural|neural|online/i.test(n))s+=40;if(/google/i.test(n))s+=30;if(v.localService)s+=5;if(/compact|eloquence|grandma|grandpa|bad news|bells|boing|bubbles|cellos|jester|organ|superstar|trinoids|whisper|wobble|zarvox|bahh|albert|fred|junior|ralph|kathy|good news/i.test(n))s-=100;return s}
 function fillVoices(){const pre=LANGS[LG][3];VO=SY?SY.getVoices().filter(v=>v.lang.replace('_','-').toLowerCase().startsWith(pre)).sort((a,b)=>rank(b)-rank(a)):[];
  const rec=recBad?'':'<optgroup label="Записанные">'+REC[LG].map(r=>`<option value="rec:${r[0]}">${r[1]}</option>`).join('')+'</optgroup>';
  $('voice').innerHTML=rec+(VO.length?'<optgroup label="Голоса системы">'+VO.map((v,i)=>`<option value="sys:${i}">${v.name} · ${v.lang}</option>`).join('')+'</optgroup>':'')||'<option>нет голоса</option>';
- const pv=P.voices[LG];if(pv&&[...$('voice').options].some(o=>o.value==pv))$('voice').value=pv;else{const j=VO.findIndex(v=>v.name==pv);if(j>=0)$('voice').value='sys:'+j}
+ P.v2=P.v2||{};const pv=P.v2[LG];if(pv&&[...$('voice').options].some(o=>o.value==pv))$('voice').value=pv;else{const j=VO.findIndex(v=>v.name==pv);if(j>=0)$('voice').value='sys:'+j}
  if(!recBad){$('vnote').textContent='Записанные голоса — лучшее качество. Голоса системы работают и без интернета.';return}
  $('vnote').innerHTML=VO.length?'Хочешь голос лучше — на Mac: Системные настройки → Универсальный доступ → Чтение вслух → кнопка ⓘ у «Голос системы», скачай «улучшенный» голос для языка. Или открой страницу в Chrome.':'<span class="warn">В системе нет голоса для этого языка. На Mac: Системные настройки → Универсальный доступ → Чтение вслух → кнопка ⓘ у «Голос системы» → скачай голос нужного языка, потом перезагрузи страницу. Или открой страницу в Chrome — там голоса уже есть.</span>'}
 fillVoices();if(SY){SY.onvoiceschanged=fillVoices;setTimeout(fillVoices,600)}
@@ -172,9 +172,11 @@ function stopAll(){tok++;if(SY)SY.cancel();if(AUD){AUD.pause();AUD=null}if(fbA){
 function speak(mul=1,times){
  stopAll();const n=times||+$('reps').value,t=tok,text=cur()[0];let k=0;S.played++;const sel=$('voice').value||'';
  if(sel.startsWith('rec:')&&!recBad){const src=`audio/${LG}/${sel.slice(4)}/${L()[S.les].id}-${S.i}.mp3`;
-  const play=()=>{if(t!==tok)return;const a=new Audio(src);AUD=a;a.preservesPitch=true;a.playbackRate=+$('rate').value*mul*(k?0.92:1);
+  const play=()=>{if(t!==tok)return;const bk=src.slice(9,-4),a=new Audio(BUN[LG]&&BUN[LG][bk]||src);AUD=a;a.preservesPitch=true;a.playbackRate=+$('rate').value*mul*(k?0.92:1);
    a.onplaying=()=>talk(true);a.onended=()=>{talk(false);k++;if(k<n&&t===tok)setTimeout(play,700)};
-   a.onerror=()=>{talk(false);if(t!==tok)return;recBad=true;fillVoices();toast('Записанные голоса тут не загрузились — включаю голос системы');speak(mul,times)};
+   a.onerror=()=>{talk(false);if(t!==tok)return;const key=src.slice(9,-4);
+    if(!a.src.startsWith('data:')&&BUN[LG]!==null){(BUN[LG]?Promise.resolve(BUN[LG]):fetch('audio/'+LG+'.json').then(r=>{if(!r.ok)throw 0;return r.json()})).then(j=>{BUN[LG]=j;if(t!==tok)return;if(!j[key])throw 0;const b=new Audio(j[key]);b.onplaying=a.onplaying;b.onended=a.onended;b.onerror=()=>{};b.preservesPitch=true;b.playbackRate=a.playbackRate;AUD=b;b.play().catch(()=>{})}).catch(()=>{BUN[LG]=null;if(t!==tok)return;recBad=true;fillVoices();toast('Записанные голоса тут не загрузились — включаю голос системы');speak(mul,times)});return}
+    recBad=true;fillVoices();toast('Записанные голоса тут не загрузились — включаю голос системы');speak(mul,times)};
    a.play().catch(e=>{if(e.name=='NotAllowedError'){talk(false);toast('Нажми «Слушать», чтобы включить звук')}})};
   play();return}
  if(!SY){toast('Браузер не умеет озвучивать текст');return}
@@ -236,7 +238,7 @@ $('langs').onclick=e=>{const b=e.target.closest('button');if(!b)return;LG=b.data
 $('modes').onclick=e=>{const b=e.target.closest('button');if(!b)return;S.mode=b.dataset.m;document.querySelectorAll('#modes button').forEach(x=>x.classList.toggle('on',x==b));load(S.les,S.i)};
 $('lessons').onclick=e=>{const b=e.target.closest('.les');if(b)load(+b.dataset.i,0)};
 $('accb').onclick=e=>{const b=e.target.closest('button');if(b){type(b.dataset.c);focusHid()}};
-$('voice').onchange=()=>{const s=$('voice').value;P.voices[LG]=s.startsWith('sys:')?(VO[+s.slice(4)]||{}).name:s;save();speak(1,1)};
+$('voice').onchange=()=>{const s=$('voice').value;P.v2=P.v2||{};P.v2[LG]=s.startsWith('sys:')?(VO[+s.slice(4)]||{}).name:s;save();speak(1,1)};
 $('strict').onchange=()=>load(S.les,S.i);
 const playBtn=mul=>{if(S.mode=='blind'&&S.played>0){toast('Во «Вслепую» фраза звучит один раз');return}speak(mul,S.mode=='blind'?1:undefined)};
 $('play').onclick=()=>{playBtn(1);focusHid()};$('slow').onclick=()=>{playBtn(.7);focusHid()};$('hintb').onclick=()=>{hint();focusHid()};$('skip').onclick=()=>{next();focusHid()};
