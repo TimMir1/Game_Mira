@@ -1,0 +1,3542 @@
+[
+{
+"file": "audio/en/sonia/cafe-0.mp3",
+"voice": "en-GB-SoniaNeural",
+"text": "Can I have a flat white, please?"
+},
+{
+"file": "audio/en/sonia/cafe-1.mp3",
+"voice": "en-GB-SoniaNeural",
+"text": "Small or large?"
+},
+{
+"file": "audio/en/sonia/cafe-2.mp3",
+"voice": "en-GB-SoniaNeural",
+"text": "Large, with oat milk."
+},
+{
+"file": "audio/en/sonia/cafe-3.mp3",
+"voice": "en-GB-SoniaNeural",
+"text": "That will be four dollars."
+},
+{
+"file": "audio/en/sonia/cafe-4.mp3",
+"voice": "en-GB-SoniaNeural",
+"text": "Can I pay by card?"
+},
+{
+"file": "audio/en/sonia/cafe-5.mp3",
+"voice": "en-GB-SoniaNeural",
+"text": "Have a nice day!"
+},
+{
+"file": "audio/en/sonia/shop-0.mp3",
+"voice": "en-GB-SoniaNeural",
+"text": "Where can I find the milk?"
+},
+{
+"file": "audio/en/sonia/shop-1.mp3",
+"voice": "en-GB-SoniaNeural",
+"text": "It is in the last aisle."
+},
+{
+"file": "audio/en/sonia/shop-2.mp3",
+"voice": "en-GB-SoniaNeural",
+"text": "Do you have a bigger bag?"
+},
+{
+"file": "audio/en/sonia/shop-3.mp3",
+"voice": "en-GB-SoniaNeural",
+"text": "These apples are very fresh."
+},
+{
+"file": "audio/en/sonia/shop-4.mp3",
+"voice": "en-GB-SoniaNeural",
+"text": "I need a receipt, please."
+},
+{
+"file": "audio/en/sonia/shop-5.mp3",
+"voice": "en-GB-SoniaNeural",
+"text": "See you next week!"
+},
+{
+"file": "audio/en/sonia/office-0.mp3",
+"voice": "en-GB-SoniaNeural",
+"text": "I pressed the wrong button in the lift."
+},
+{
+"file": "audio/en/sonia/office-1.mp3",
+"voice": "en-GB-SoniaNeural",
+"text": "This is the fifth floor, not the sixth."
+},
+{
+"file": "audio/en/sonia/office-2.mp3",
+"voice": "en-GB-SoniaNeural",
+"text": "Excuse me, is this the marketing team?"
+},
+{
+"file": "audio/en/sonia/office-3.mp3",
+"voice": "en-GB-SoniaNeural",
+"text": "No, they moved upstairs last week."
+},
+{
+"file": "audio/en/sonia/office-4.mp3",
+"voice": "en-GB-SoniaNeural",
+"text": "I will take the stairs this time."
+},
+{
+"file": "audio/en/sonia/office-5.mp3",
+"voice": "en-GB-SoniaNeural",
+"text": "Wrong floor. Wrong office. Good morning!"
+},
+{
+"file": "audio/en/sonia/trip-0.mp3",
+"voice": "en-GB-SoniaNeural",
+"text": "How do I get to Shibuya station?"
+},
+{
+"file": "audio/en/sonia/trip-1.mp3",
+"voice": "en-GB-SoniaNeural",
+"text": "Take the green line and change at Shinjuku."
+},
+{
+"file": "audio/en/sonia/trip-2.mp3",
+"voice": "en-GB-SoniaNeural",
+"text": "Is it far from here on foot?"
+},
+{
+"file": "audio/en/sonia/trip-3.mp3",
+"voice": "en-GB-SoniaNeural",
+"text": "About twenty minutes, straight down this street."
+},
+{
+"file": "audio/en/sonia/trip-4.mp3",
+"voice": "en-GB-SoniaNeural",
+"text": "Thank you so much for your help."
+},
+{
+"file": "audio/en/sonia/trip-5.mp3",
+"voice": "en-GB-SoniaNeural",
+"text": "The city looks beautiful at night."
+},
+{
+"file": "audio/en/sonia/doc-0.mp3",
+"voice": "en-GB-SoniaNeural",
+"text": "I have had a headache since Monday."
+},
+{
+"file": "audio/en/sonia/doc-1.mp3",
+"voice": "en-GB-SoniaNeural",
+"text": "Do you have a temperature?"
+},
+{
+"file": "audio/en/sonia/doc-2.mp3",
+"voice": "en-GB-SoniaNeural",
+"text": "Take one tablet after every meal."
+},
+{
+"file": "audio/en/sonia/doc-3.mp3",
+"voice": "en-GB-SoniaNeural",
+"text": "You should drink more water."
+},
+{
+"file": "audio/en/sonia/doc-4.mp3",
+"voice": "en-GB-SoniaNeural",
+"text": "Come back if it gets worse."
+},
+{
+"file": "audio/en/sonia/doc-5.mp3",
+"voice": "en-GB-SoniaNeural",
+"text": "Thank you, I feel better already."
+},
+{
+"file": "audio/en/sonia/home-0.mp3",
+"voice": "en-GB-SoniaNeural",
+"text": "My daughter wants pancakes for breakfast."
+},
+{
+"file": "audio/en/sonia/home-1.mp3",
+"voice": "en-GB-SoniaNeural",
+"text": "The baby is still sleeping."
+},
+{
+"file": "audio/en/sonia/home-2.mp3",
+"voice": "en-GB-SoniaNeural",
+"text": "Let's go to the park after lunch."
+},
+{
+"file": "audio/en/sonia/home-3.mp3",
+"voice": "en-GB-SoniaNeural",
+"text": "Don't forget your warm hat."
+},
+{
+"file": "audio/en/sonia/home-4.mp3",
+"voice": "en-GB-SoniaNeural",
+"text": "The cat is sitting on my laptop again."
+},
+{
+"file": "audio/en/sonia/home-5.mp3",
+"voice": "en-GB-SoniaNeural",
+"text": "It was a quiet and happy day."
+},
+{
+"file": "audio/en/sonia/air-0.mp3",
+"voice": "en-GB-SoniaNeural",
+"text": "My connecting flight has already left."
+},
+{
+"file": "audio/en/sonia/air-1.mp3",
+"voice": "en-GB-SoniaNeural",
+"text": "Could you put me on the next one?"
+},
+{
+"file": "audio/en/sonia/air-2.mp3",
+"voice": "en-GB-SoniaNeural",
+"text": "There is one seat left at six thirty."
+},
+{
+"file": "audio/en/sonia/air-3.mp3",
+"voice": "en-GB-SoniaNeural",
+"text": "Will my luggage be transferred automatically?"
+},
+{
+"file": "audio/en/sonia/air-4.mp3",
+"voice": "en-GB-SoniaNeural",
+"text": "Please keep your boarding pass with you."
+},
+{
+"file": "audio/en/sonia/air-5.mp3",
+"voice": "en-GB-SoniaNeural",
+"text": "I guess I have time for dinner now."
+},
+{
+"file": "audio/en/sonia/job-0.mp3",
+"voice": "en-GB-SoniaNeural",
+"text": "Tell me a little about yourself."
+},
+{
+"file": "audio/en/sonia/job-1.mp3",
+"voice": "en-GB-SoniaNeural",
+"text": "I have been a designer for six years."
+},
+{
+"file": "audio/en/sonia/job-2.mp3",
+"voice": "en-GB-SoniaNeural",
+"text": "Why do you want to join our company?"
+},
+{
+"file": "audio/en/sonia/job-3.mp3",
+"voice": "en-GB-SoniaNeural",
+"text": "I love building products people actually use."
+},
+{
+"file": "audio/en/sonia/job-4.mp3",
+"voice": "en-GB-SoniaNeural",
+"text": "What is your biggest weakness?"
+},
+{
+"file": "audio/en/sonia/job-5.mp3",
+"voice": "en-GB-SoniaNeural",
+"text": "I sometimes care too much about details."
+},
+{
+"file": "audio/en/sonia/reno-0.mp3",
+"voice": "en-GB-SoniaNeural",
+"text": "We are finally renovating the kitchen."
+},
+{
+"file": "audio/en/sonia/reno-1.mp3",
+"voice": "en-GB-SoniaNeural",
+"text": "The old tiles have to come off first."
+},
+{
+"file": "audio/en/sonia/reno-2.mp3",
+"voice": "en-GB-SoniaNeural",
+"text": "How much will the new sink cost?"
+},
+{
+"file": "audio/en/sonia/reno-3.mp3",
+"voice": "en-GB-SoniaNeural",
+"text": "The electrician is coming on Tuesday."
+},
+{
+"file": "audio/en/sonia/reno-4.mp3",
+"voice": "en-GB-SoniaNeural",
+"text": "Please cover the floor before painting."
+},
+{
+"file": "audio/en/sonia/reno-5.mp3",
+"voice": "en-GB-SoniaNeural",
+"text": "It took two weeks longer than planned."
+},
+{
+"file": "audio/en/sonia/code-0.mp3",
+"voice": "en-GB-SoniaNeural",
+"text": "The build passed, but production is down."
+},
+{
+"file": "audio/en/sonia/code-1.mp3",
+"voice": "en-GB-SoniaNeural",
+"text": "Someone forgot to update the environment variables."
+},
+{
+"file": "audio/en/sonia/code-2.mp3",
+"voice": "en-GB-SoniaNeural",
+"text": "Let us roll back before anyone notices."
+},
+{
+"file": "audio/en/sonia/code-3.mp3",
+"voice": "en-GB-SoniaNeural",
+"text": "The logs are full of timeout errors."
+},
+{
+"file": "audio/en/sonia/code-4.mp3",
+"voice": "en-GB-SoniaNeural",
+"text": "I would rather fix it properly tomorrow."
+},
+{
+"file": "audio/en/sonia/code-5.mp3",
+"voice": "en-GB-SoniaNeural",
+"text": "Never deploy on a Friday evening."
+},
+{
+"file": "audio/en/sonia/meet-0.mp3",
+"voice": "en-GB-SoniaNeural",
+"text": "Let's keep this meeting under thirty minutes."
+},
+{
+"file": "audio/en/sonia/meet-1.mp3",
+"voice": "en-GB-SoniaNeural",
+"text": "The client has changed the requirements again."
+},
+{
+"file": "audio/en/sonia/meet-2.mp3",
+"voice": "en-GB-SoniaNeural",
+"text": "We cannot deliver everything by the deadline."
+},
+{
+"file": "audio/en/sonia/meet-3.mp3",
+"voice": "en-GB-SoniaNeural",
+"text": "I suggest we prioritise the most urgent tasks."
+},
+{
+"file": "audio/en/sonia/meet-4.mp3",
+"voice": "en-GB-SoniaNeural",
+"text": "Could you send me a summary afterwards?"
+},
+{
+"file": "audio/en/sonia/meet-5.mp3",
+"voice": "en-GB-SoniaNeural",
+"text": "Somehow it lasted two hours anyway."
+},
+{
+"file": "audio/en/guy/cafe-0.mp3",
+"voice": "en-US-GuyNeural",
+"text": "Can I have a flat white, please?"
+},
+{
+"file": "audio/en/guy/cafe-1.mp3",
+"voice": "en-US-GuyNeural",
+"text": "Small or large?"
+},
+{
+"file": "audio/en/guy/cafe-2.mp3",
+"voice": "en-US-GuyNeural",
+"text": "Large, with oat milk."
+},
+{
+"file": "audio/en/guy/cafe-3.mp3",
+"voice": "en-US-GuyNeural",
+"text": "That will be four dollars."
+},
+{
+"file": "audio/en/guy/cafe-4.mp3",
+"voice": "en-US-GuyNeural",
+"text": "Can I pay by card?"
+},
+{
+"file": "audio/en/guy/cafe-5.mp3",
+"voice": "en-US-GuyNeural",
+"text": "Have a nice day!"
+},
+{
+"file": "audio/en/guy/shop-0.mp3",
+"voice": "en-US-GuyNeural",
+"text": "Where can I find the milk?"
+},
+{
+"file": "audio/en/guy/shop-1.mp3",
+"voice": "en-US-GuyNeural",
+"text": "It is in the last aisle."
+},
+{
+"file": "audio/en/guy/shop-2.mp3",
+"voice": "en-US-GuyNeural",
+"text": "Do you have a bigger bag?"
+},
+{
+"file": "audio/en/guy/shop-3.mp3",
+"voice": "en-US-GuyNeural",
+"text": "These apples are very fresh."
+},
+{
+"file": "audio/en/guy/shop-4.mp3",
+"voice": "en-US-GuyNeural",
+"text": "I need a receipt, please."
+},
+{
+"file": "audio/en/guy/shop-5.mp3",
+"voice": "en-US-GuyNeural",
+"text": "See you next week!"
+},
+{
+"file": "audio/en/guy/office-0.mp3",
+"voice": "en-US-GuyNeural",
+"text": "I pressed the wrong button in the lift."
+},
+{
+"file": "audio/en/guy/office-1.mp3",
+"voice": "en-US-GuyNeural",
+"text": "This is the fifth floor, not the sixth."
+},
+{
+"file": "audio/en/guy/office-2.mp3",
+"voice": "en-US-GuyNeural",
+"text": "Excuse me, is this the marketing team?"
+},
+{
+"file": "audio/en/guy/office-3.mp3",
+"voice": "en-US-GuyNeural",
+"text": "No, they moved upstairs last week."
+},
+{
+"file": "audio/en/guy/office-4.mp3",
+"voice": "en-US-GuyNeural",
+"text": "I will take the stairs this time."
+},
+{
+"file": "audio/en/guy/office-5.mp3",
+"voice": "en-US-GuyNeural",
+"text": "Wrong floor. Wrong office. Good morning!"
+},
+{
+"file": "audio/en/guy/trip-0.mp3",
+"voice": "en-US-GuyNeural",
+"text": "How do I get to Shibuya station?"
+},
+{
+"file": "audio/en/guy/trip-1.mp3",
+"voice": "en-US-GuyNeural",
+"text": "Take the green line and change at Shinjuku."
+},
+{
+"file": "audio/en/guy/trip-2.mp3",
+"voice": "en-US-GuyNeural",
+"text": "Is it far from here on foot?"
+},
+{
+"file": "audio/en/guy/trip-3.mp3",
+"voice": "en-US-GuyNeural",
+"text": "About twenty minutes, straight down this street."
+},
+{
+"file": "audio/en/guy/trip-4.mp3",
+"voice": "en-US-GuyNeural",
+"text": "Thank you so much for your help."
+},
+{
+"file": "audio/en/guy/trip-5.mp3",
+"voice": "en-US-GuyNeural",
+"text": "The city looks beautiful at night."
+},
+{
+"file": "audio/en/guy/doc-0.mp3",
+"voice": "en-US-GuyNeural",
+"text": "I have had a headache since Monday."
+},
+{
+"file": "audio/en/guy/doc-1.mp3",
+"voice": "en-US-GuyNeural",
+"text": "Do you have a temperature?"
+},
+{
+"file": "audio/en/guy/doc-2.mp3",
+"voice": "en-US-GuyNeural",
+"text": "Take one tablet after every meal."
+},
+{
+"file": "audio/en/guy/doc-3.mp3",
+"voice": "en-US-GuyNeural",
+"text": "You should drink more water."
+},
+{
+"file": "audio/en/guy/doc-4.mp3",
+"voice": "en-US-GuyNeural",
+"text": "Come back if it gets worse."
+},
+{
+"file": "audio/en/guy/doc-5.mp3",
+"voice": "en-US-GuyNeural",
+"text": "Thank you, I feel better already."
+},
+{
+"file": "audio/en/guy/home-0.mp3",
+"voice": "en-US-GuyNeural",
+"text": "My daughter wants pancakes for breakfast."
+},
+{
+"file": "audio/en/guy/home-1.mp3",
+"voice": "en-US-GuyNeural",
+"text": "The baby is still sleeping."
+},
+{
+"file": "audio/en/guy/home-2.mp3",
+"voice": "en-US-GuyNeural",
+"text": "Let's go to the park after lunch."
+},
+{
+"file": "audio/en/guy/home-3.mp3",
+"voice": "en-US-GuyNeural",
+"text": "Don't forget your warm hat."
+},
+{
+"file": "audio/en/guy/home-4.mp3",
+"voice": "en-US-GuyNeural",
+"text": "The cat is sitting on my laptop again."
+},
+{
+"file": "audio/en/guy/home-5.mp3",
+"voice": "en-US-GuyNeural",
+"text": "It was a quiet and happy day."
+},
+{
+"file": "audio/en/guy/air-0.mp3",
+"voice": "en-US-GuyNeural",
+"text": "My connecting flight has already left."
+},
+{
+"file": "audio/en/guy/air-1.mp3",
+"voice": "en-US-GuyNeural",
+"text": "Could you put me on the next one?"
+},
+{
+"file": "audio/en/guy/air-2.mp3",
+"voice": "en-US-GuyNeural",
+"text": "There is one seat left at six thirty."
+},
+{
+"file": "audio/en/guy/air-3.mp3",
+"voice": "en-US-GuyNeural",
+"text": "Will my luggage be transferred automatically?"
+},
+{
+"file": "audio/en/guy/air-4.mp3",
+"voice": "en-US-GuyNeural",
+"text": "Please keep your boarding pass with you."
+},
+{
+"file": "audio/en/guy/air-5.mp3",
+"voice": "en-US-GuyNeural",
+"text": "I guess I have time for dinner now."
+},
+{
+"file": "audio/en/guy/job-0.mp3",
+"voice": "en-US-GuyNeural",
+"text": "Tell me a little about yourself."
+},
+{
+"file": "audio/en/guy/job-1.mp3",
+"voice": "en-US-GuyNeural",
+"text": "I have been a designer for six years."
+},
+{
+"file": "audio/en/guy/job-2.mp3",
+"voice": "en-US-GuyNeural",
+"text": "Why do you want to join our company?"
+},
+{
+"file": "audio/en/guy/job-3.mp3",
+"voice": "en-US-GuyNeural",
+"text": "I love building products people actually use."
+},
+{
+"file": "audio/en/guy/job-4.mp3",
+"voice": "en-US-GuyNeural",
+"text": "What is your biggest weakness?"
+},
+{
+"file": "audio/en/guy/job-5.mp3",
+"voice": "en-US-GuyNeural",
+"text": "I sometimes care too much about details."
+},
+{
+"file": "audio/en/guy/reno-0.mp3",
+"voice": "en-US-GuyNeural",
+"text": "We are finally renovating the kitchen."
+},
+{
+"file": "audio/en/guy/reno-1.mp3",
+"voice": "en-US-GuyNeural",
+"text": "The old tiles have to come off first."
+},
+{
+"file": "audio/en/guy/reno-2.mp3",
+"voice": "en-US-GuyNeural",
+"text": "How much will the new sink cost?"
+},
+{
+"file": "audio/en/guy/reno-3.mp3",
+"voice": "en-US-GuyNeural",
+"text": "The electrician is coming on Tuesday."
+},
+{
+"file": "audio/en/guy/reno-4.mp3",
+"voice": "en-US-GuyNeural",
+"text": "Please cover the floor before painting."
+},
+{
+"file": "audio/en/guy/reno-5.mp3",
+"voice": "en-US-GuyNeural",
+"text": "It took two weeks longer than planned."
+},
+{
+"file": "audio/en/guy/code-0.mp3",
+"voice": "en-US-GuyNeural",
+"text": "The build passed, but production is down."
+},
+{
+"file": "audio/en/guy/code-1.mp3",
+"voice": "en-US-GuyNeural",
+"text": "Someone forgot to update the environment variables."
+},
+{
+"file": "audio/en/guy/code-2.mp3",
+"voice": "en-US-GuyNeural",
+"text": "Let us roll back before anyone notices."
+},
+{
+"file": "audio/en/guy/code-3.mp3",
+"voice": "en-US-GuyNeural",
+"text": "The logs are full of timeout errors."
+},
+{
+"file": "audio/en/guy/code-4.mp3",
+"voice": "en-US-GuyNeural",
+"text": "I would rather fix it properly tomorrow."
+},
+{
+"file": "audio/en/guy/code-5.mp3",
+"voice": "en-US-GuyNeural",
+"text": "Never deploy on a Friday evening."
+},
+{
+"file": "audio/en/guy/meet-0.mp3",
+"voice": "en-US-GuyNeural",
+"text": "Let's keep this meeting under thirty minutes."
+},
+{
+"file": "audio/en/guy/meet-1.mp3",
+"voice": "en-US-GuyNeural",
+"text": "The client has changed the requirements again."
+},
+{
+"file": "audio/en/guy/meet-2.mp3",
+"voice": "en-US-GuyNeural",
+"text": "We cannot deliver everything by the deadline."
+},
+{
+"file": "audio/en/guy/meet-3.mp3",
+"voice": "en-US-GuyNeural",
+"text": "I suggest we prioritise the most urgent tasks."
+},
+{
+"file": "audio/en/guy/meet-4.mp3",
+"voice": "en-US-GuyNeural",
+"text": "Could you send me a summary afterwards?"
+},
+{
+"file": "audio/en/guy/meet-5.mp3",
+"voice": "en-US-GuyNeural",
+"text": "Somehow it lasted two hours anyway."
+},
+{
+"file": "audio/es/elvira/cafe-0.mp3",
+"voice": "es-ES-ElviraNeural",
+"text": "¡Hola! ¿Qué te pongo?"
+},
+{
+"file": "audio/es/elvira/cafe-1.mp3",
+"voice": "es-ES-ElviraNeural",
+"text": "Un café con leche, por favor."
+},
+{
+"file": "audio/es/elvira/cafe-2.mp3",
+"voice": "es-ES-ElviraNeural",
+"text": "¿Lo quieres para llevar?"
+},
+{
+"file": "audio/es/elvira/cafe-3.mp3",
+"voice": "es-ES-ElviraNeural",
+"text": "No, me lo tomo aquí."
+},
+{
+"file": "audio/es/elvira/cafe-4.mp3",
+"voice": "es-ES-ElviraNeural",
+"text": "¿Cuánto es?"
+},
+{
+"file": "audio/es/elvira/cafe-5.mp3",
+"voice": "es-ES-ElviraNeural",
+"text": "Son dos euros con cincuenta."
+},
+{
+"file": "audio/es/elvira/shop-0.mp3",
+"voice": "es-ES-ElviraNeural",
+"text": "¿Dónde está la leche?"
+},
+{
+"file": "audio/es/elvira/shop-1.mp3",
+"voice": "es-ES-ElviraNeural",
+"text": "Está en el último pasillo."
+},
+{
+"file": "audio/es/elvira/shop-2.mp3",
+"voice": "es-ES-ElviraNeural",
+"text": "¿Tiene una bolsa más grande?"
+},
+{
+"file": "audio/es/elvira/shop-3.mp3",
+"voice": "es-ES-ElviraNeural",
+"text": "Estas manzanas son muy frescas."
+},
+{
+"file": "audio/es/elvira/shop-4.mp3",
+"voice": "es-ES-ElviraNeural",
+"text": "Necesito el ticket, por favor."
+},
+{
+"file": "audio/es/elvira/shop-5.mp3",
+"voice": "es-ES-ElviraNeural",
+"text": "¡Hasta la próxima semana!"
+},
+{
+"file": "audio/es/elvira/office-0.mp3",
+"voice": "es-ES-ElviraNeural",
+"text": "Me he equivocado de planta."
+},
+{
+"file": "audio/es/elvira/office-1.mp3",
+"voice": "es-ES-ElviraNeural",
+"text": "Esta es la quinta, no la sexta."
+},
+{
+"file": "audio/es/elvira/office-2.mp3",
+"voice": "es-ES-ElviraNeural",
+"text": "Perdona, ¿es el equipo de marketing?"
+},
+{
+"file": "audio/es/elvira/office-3.mp3",
+"voice": "es-ES-ElviraNeural",
+"text": "No, se mudaron arriba la semana pasada."
+},
+{
+"file": "audio/es/elvira/office-4.mp3",
+"voice": "es-ES-ElviraNeural",
+"text": "Esta vez voy a subir por las escaleras."
+},
+{
+"file": "audio/es/elvira/office-5.mp3",
+"voice": "es-ES-ElviraNeural",
+"text": "¡Buenos días a todos!"
+},
+{
+"file": "audio/es/elvira/tapas-0.mp3",
+"voice": "es-ES-ElviraNeural",
+"text": "¿Tenéis una mesa para cuatro?"
+},
+{
+"file": "audio/es/elvira/tapas-1.mp3",
+"voice": "es-ES-ElviraNeural",
+"text": "Queremos unas bravas y una tortilla."
+},
+{
+"file": "audio/es/elvira/tapas-2.mp3",
+"voice": "es-ES-ElviraNeural",
+"text": "¿Qué vino nos recomiendas?"
+},
+{
+"file": "audio/es/elvira/tapas-3.mp3",
+"voice": "es-ES-ElviraNeural",
+"text": "El tinto de la casa está muy bueno."
+},
+{
+"file": "audio/es/elvira/tapas-4.mp3",
+"voice": "es-ES-ElviraNeural",
+"text": "La cuenta, cuando puedas."
+},
+{
+"file": "audio/es/elvira/tapas-5.mp3",
+"voice": "es-ES-ElviraNeural",
+"text": "¡Ha sido una noche increíble!"
+},
+{
+"file": "audio/es/elvira/madrid-0.mp3",
+"voice": "es-ES-ElviraNeural",
+"text": "¿Cómo llego a la Puerta del Sol?"
+},
+{
+"file": "audio/es/elvira/madrid-1.mp3",
+"voice": "es-ES-ElviraNeural",
+"text": "Coge la línea dos y baja en Sol."
+},
+{
+"file": "audio/es/elvira/madrid-2.mp3",
+"voice": "es-ES-ElviraNeural",
+"text": "¿Está lejos de aquí andando?"
+},
+{
+"file": "audio/es/elvira/madrid-3.mp3",
+"voice": "es-ES-ElviraNeural",
+"text": "Unos quince minutos, todo recto."
+},
+{
+"file": "audio/es/elvira/madrid-4.mp3",
+"voice": "es-ES-ElviraNeural",
+"text": "¡Muchas gracias por tu ayuda!"
+},
+{
+"file": "audio/es/elvira/madrid-5.mp3",
+"voice": "es-ES-ElviraNeural",
+"text": "La ciudad es preciosa de noche."
+},
+{
+"file": "audio/es/elvira/doc-0.mp3",
+"voice": "es-ES-ElviraNeural",
+"text": "Me duele la cabeza desde el lunes."
+},
+{
+"file": "audio/es/elvira/doc-1.mp3",
+"voice": "es-ES-ElviraNeural",
+"text": "¿Tiene fiebre?"
+},
+{
+"file": "audio/es/elvira/doc-2.mp3",
+"voice": "es-ES-ElviraNeural",
+"text": "Tome una pastilla después de cada comida."
+},
+{
+"file": "audio/es/elvira/doc-3.mp3",
+"voice": "es-ES-ElviraNeural",
+"text": "Debe beber más agua."
+},
+{
+"file": "audio/es/elvira/doc-4.mp3",
+"voice": "es-ES-ElviraNeural",
+"text": "Vuelva si se encuentra peor."
+},
+{
+"file": "audio/es/elvira/doc-5.mp3",
+"voice": "es-ES-ElviraNeural",
+"text": "Gracias, ya me siento mejor."
+},
+{
+"file": "audio/es/elvira/home-0.mp3",
+"voice": "es-ES-ElviraNeural",
+"text": "Mi hija quiere tortitas para desayunar."
+},
+{
+"file": "audio/es/elvira/home-1.mp3",
+"voice": "es-ES-ElviraNeural",
+"text": "El bebé todavía está durmiendo."
+},
+{
+"file": "audio/es/elvira/home-2.mp3",
+"voice": "es-ES-ElviraNeural",
+"text": "Vamos al parque después de comer."
+},
+{
+"file": "audio/es/elvira/home-3.mp3",
+"voice": "es-ES-ElviraNeural",
+"text": "No olvides el gorro."
+},
+{
+"file": "audio/es/elvira/home-4.mp3",
+"voice": "es-ES-ElviraNeural",
+"text": "El gato está otra vez en mi portátil."
+},
+{
+"file": "audio/es/elvira/home-5.mp3",
+"voice": "es-ES-ElviraNeural",
+"text": "Ha sido un día tranquilo y feliz."
+},
+{
+"file": "audio/es/elvira/air-0.mp3",
+"voice": "es-ES-ElviraNeural",
+"text": "He perdido mi vuelo de conexión."
+},
+{
+"file": "audio/es/elvira/air-1.mp3",
+"voice": "es-ES-ElviraNeural",
+"text": "¿Me puede poner en el siguiente?"
+},
+{
+"file": "audio/es/elvira/air-2.mp3",
+"voice": "es-ES-ElviraNeural",
+"text": "Queda un asiento a las seis y media."
+},
+{
+"file": "audio/es/elvira/air-3.mp3",
+"voice": "es-ES-ElviraNeural",
+"text": "¿Mi maleta irá en ese avión?"
+},
+{
+"file": "audio/es/elvira/air-4.mp3",
+"voice": "es-ES-ElviraNeural",
+"text": "Guarde la tarjeta de embarque, por favor."
+},
+{
+"file": "audio/es/elvira/air-5.mp3",
+"voice": "es-ES-ElviraNeural",
+"text": "Bueno, ahora tengo tiempo para cenar."
+},
+{
+"file": "audio/es/elvira/job-0.mp3",
+"voice": "es-ES-ElviraNeural",
+"text": "Háblame un poco de ti."
+},
+{
+"file": "audio/es/elvira/job-1.mp3",
+"voice": "es-ES-ElviraNeural",
+"text": "Llevo seis años trabajando como diseñadora."
+},
+{
+"file": "audio/es/elvira/job-2.mp3",
+"voice": "es-ES-ElviraNeural",
+"text": "¿Por qué quieres trabajar con nosotros?"
+},
+{
+"file": "audio/es/elvira/job-3.mp3",
+"voice": "es-ES-ElviraNeural",
+"text": "Me encanta crear cosas que la gente usa."
+},
+{
+"file": "audio/es/elvira/job-4.mp3",
+"voice": "es-ES-ElviraNeural",
+"text": "¿Cuál es tu mayor defecto?"
+},
+{
+"file": "audio/es/elvira/job-5.mp3",
+"voice": "es-ES-ElviraNeural",
+"text": "A veces soy demasiado perfeccionista."
+},
+{
+"file": "audio/es/elvira/reno-0.mp3",
+"voice": "es-ES-ElviraNeural",
+"text": "Por fin estamos reformando la cocina."
+},
+{
+"file": "audio/es/elvira/reno-1.mp3",
+"voice": "es-ES-ElviraNeural",
+"text": "Primero hay que quitar los azulejos viejos."
+},
+{
+"file": "audio/es/elvira/reno-2.mp3",
+"voice": "es-ES-ElviraNeural",
+"text": "¿Cuánto cuesta el fregadero nuevo?"
+},
+{
+"file": "audio/es/elvira/reno-3.mp3",
+"voice": "es-ES-ElviraNeural",
+"text": "El electricista viene el martes."
+},
+{
+"file": "audio/es/elvira/reno-4.mp3",
+"voice": "es-ES-ElviraNeural",
+"text": "Cubre el suelo antes de pintar."
+},
+{
+"file": "audio/es/elvira/reno-5.mp3",
+"voice": "es-ES-ElviraNeural",
+"text": "Tardamos dos semanas más de lo previsto."
+},
+{
+"file": "audio/es/alvaro/cafe-0.mp3",
+"voice": "es-ES-AlvaroNeural",
+"text": "¡Hola! ¿Qué te pongo?"
+},
+{
+"file": "audio/es/alvaro/cafe-1.mp3",
+"voice": "es-ES-AlvaroNeural",
+"text": "Un café con leche, por favor."
+},
+{
+"file": "audio/es/alvaro/cafe-2.mp3",
+"voice": "es-ES-AlvaroNeural",
+"text": "¿Lo quieres para llevar?"
+},
+{
+"file": "audio/es/alvaro/cafe-3.mp3",
+"voice": "es-ES-AlvaroNeural",
+"text": "No, me lo tomo aquí."
+},
+{
+"file": "audio/es/alvaro/cafe-4.mp3",
+"voice": "es-ES-AlvaroNeural",
+"text": "¿Cuánto es?"
+},
+{
+"file": "audio/es/alvaro/cafe-5.mp3",
+"voice": "es-ES-AlvaroNeural",
+"text": "Son dos euros con cincuenta."
+},
+{
+"file": "audio/es/alvaro/shop-0.mp3",
+"voice": "es-ES-AlvaroNeural",
+"text": "¿Dónde está la leche?"
+},
+{
+"file": "audio/es/alvaro/shop-1.mp3",
+"voice": "es-ES-AlvaroNeural",
+"text": "Está en el último pasillo."
+},
+{
+"file": "audio/es/alvaro/shop-2.mp3",
+"voice": "es-ES-AlvaroNeural",
+"text": "¿Tiene una bolsa más grande?"
+},
+{
+"file": "audio/es/alvaro/shop-3.mp3",
+"voice": "es-ES-AlvaroNeural",
+"text": "Estas manzanas son muy frescas."
+},
+{
+"file": "audio/es/alvaro/shop-4.mp3",
+"voice": "es-ES-AlvaroNeural",
+"text": "Necesito el ticket, por favor."
+},
+{
+"file": "audio/es/alvaro/shop-5.mp3",
+"voice": "es-ES-AlvaroNeural",
+"text": "¡Hasta la próxima semana!"
+},
+{
+"file": "audio/es/alvaro/office-0.mp3",
+"voice": "es-ES-AlvaroNeural",
+"text": "Me he equivocado de planta."
+},
+{
+"file": "audio/es/alvaro/office-1.mp3",
+"voice": "es-ES-AlvaroNeural",
+"text": "Esta es la quinta, no la sexta."
+},
+{
+"file": "audio/es/alvaro/office-2.mp3",
+"voice": "es-ES-AlvaroNeural",
+"text": "Perdona, ¿es el equipo de marketing?"
+},
+{
+"file": "audio/es/alvaro/office-3.mp3",
+"voice": "es-ES-AlvaroNeural",
+"text": "No, se mudaron arriba la semana pasada."
+},
+{
+"file": "audio/es/alvaro/office-4.mp3",
+"voice": "es-ES-AlvaroNeural",
+"text": "Esta vez voy a subir por las escaleras."
+},
+{
+"file": "audio/es/alvaro/office-5.mp3",
+"voice": "es-ES-AlvaroNeural",
+"text": "¡Buenos días a todos!"
+},
+{
+"file": "audio/es/alvaro/tapas-0.mp3",
+"voice": "es-ES-AlvaroNeural",
+"text": "¿Tenéis una mesa para cuatro?"
+},
+{
+"file": "audio/es/alvaro/tapas-1.mp3",
+"voice": "es-ES-AlvaroNeural",
+"text": "Queremos unas bravas y una tortilla."
+},
+{
+"file": "audio/es/alvaro/tapas-2.mp3",
+"voice": "es-ES-AlvaroNeural",
+"text": "¿Qué vino nos recomiendas?"
+},
+{
+"file": "audio/es/alvaro/tapas-3.mp3",
+"voice": "es-ES-AlvaroNeural",
+"text": "El tinto de la casa está muy bueno."
+},
+{
+"file": "audio/es/alvaro/tapas-4.mp3",
+"voice": "es-ES-AlvaroNeural",
+"text": "La cuenta, cuando puedas."
+},
+{
+"file": "audio/es/alvaro/tapas-5.mp3",
+"voice": "es-ES-AlvaroNeural",
+"text": "¡Ha sido una noche increíble!"
+},
+{
+"file": "audio/es/alvaro/madrid-0.mp3",
+"voice": "es-ES-AlvaroNeural",
+"text": "¿Cómo llego a la Puerta del Sol?"
+},
+{
+"file": "audio/es/alvaro/madrid-1.mp3",
+"voice": "es-ES-AlvaroNeural",
+"text": "Coge la línea dos y baja en Sol."
+},
+{
+"file": "audio/es/alvaro/madrid-2.mp3",
+"voice": "es-ES-AlvaroNeural",
+"text": "¿Está lejos de aquí andando?"
+},
+{
+"file": "audio/es/alvaro/madrid-3.mp3",
+"voice": "es-ES-AlvaroNeural",
+"text": "Unos quince minutos, todo recto."
+},
+{
+"file": "audio/es/alvaro/madrid-4.mp3",
+"voice": "es-ES-AlvaroNeural",
+"text": "¡Muchas gracias por tu ayuda!"
+},
+{
+"file": "audio/es/alvaro/madrid-5.mp3",
+"voice": "es-ES-AlvaroNeural",
+"text": "La ciudad es preciosa de noche."
+},
+{
+"file": "audio/es/alvaro/doc-0.mp3",
+"voice": "es-ES-AlvaroNeural",
+"text": "Me duele la cabeza desde el lunes."
+},
+{
+"file": "audio/es/alvaro/doc-1.mp3",
+"voice": "es-ES-AlvaroNeural",
+"text": "¿Tiene fiebre?"
+},
+{
+"file": "audio/es/alvaro/doc-2.mp3",
+"voice": "es-ES-AlvaroNeural",
+"text": "Tome una pastilla después de cada comida."
+},
+{
+"file": "audio/es/alvaro/doc-3.mp3",
+"voice": "es-ES-AlvaroNeural",
+"text": "Debe beber más agua."
+},
+{
+"file": "audio/es/alvaro/doc-4.mp3",
+"voice": "es-ES-AlvaroNeural",
+"text": "Vuelva si se encuentra peor."
+},
+{
+"file": "audio/es/alvaro/doc-5.mp3",
+"voice": "es-ES-AlvaroNeural",
+"text": "Gracias, ya me siento mejor."
+},
+{
+"file": "audio/es/alvaro/home-0.mp3",
+"voice": "es-ES-AlvaroNeural",
+"text": "Mi hija quiere tortitas para desayunar."
+},
+{
+"file": "audio/es/alvaro/home-1.mp3",
+"voice": "es-ES-AlvaroNeural",
+"text": "El bebé todavía está durmiendo."
+},
+{
+"file": "audio/es/alvaro/home-2.mp3",
+"voice": "es-ES-AlvaroNeural",
+"text": "Vamos al parque después de comer."
+},
+{
+"file": "audio/es/alvaro/home-3.mp3",
+"voice": "es-ES-AlvaroNeural",
+"text": "No olvides el gorro."
+},
+{
+"file": "audio/es/alvaro/home-4.mp3",
+"voice": "es-ES-AlvaroNeural",
+"text": "El gato está otra vez en mi portátil."
+},
+{
+"file": "audio/es/alvaro/home-5.mp3",
+"voice": "es-ES-AlvaroNeural",
+"text": "Ha sido un día tranquilo y feliz."
+},
+{
+"file": "audio/es/alvaro/air-0.mp3",
+"voice": "es-ES-AlvaroNeural",
+"text": "He perdido mi vuelo de conexión."
+},
+{
+"file": "audio/es/alvaro/air-1.mp3",
+"voice": "es-ES-AlvaroNeural",
+"text": "¿Me puede poner en el siguiente?"
+},
+{
+"file": "audio/es/alvaro/air-2.mp3",
+"voice": "es-ES-AlvaroNeural",
+"text": "Queda un asiento a las seis y media."
+},
+{
+"file": "audio/es/alvaro/air-3.mp3",
+"voice": "es-ES-AlvaroNeural",
+"text": "¿Mi maleta irá en ese avión?"
+},
+{
+"file": "audio/es/alvaro/air-4.mp3",
+"voice": "es-ES-AlvaroNeural",
+"text": "Guarde la tarjeta de embarque, por favor."
+},
+{
+"file": "audio/es/alvaro/air-5.mp3",
+"voice": "es-ES-AlvaroNeural",
+"text": "Bueno, ahora tengo tiempo para cenar."
+},
+{
+"file": "audio/es/alvaro/job-0.mp3",
+"voice": "es-ES-AlvaroNeural",
+"text": "Háblame un poco de ti."
+},
+{
+"file": "audio/es/alvaro/job-1.mp3",
+"voice": "es-ES-AlvaroNeural",
+"text": "Llevo seis años trabajando como diseñadora."
+},
+{
+"file": "audio/es/alvaro/job-2.mp3",
+"voice": "es-ES-AlvaroNeural",
+"text": "¿Por qué quieres trabajar con nosotros?"
+},
+{
+"file": "audio/es/alvaro/job-3.mp3",
+"voice": "es-ES-AlvaroNeural",
+"text": "Me encanta crear cosas que la gente usa."
+},
+{
+"file": "audio/es/alvaro/job-4.mp3",
+"voice": "es-ES-AlvaroNeural",
+"text": "¿Cuál es tu mayor defecto?"
+},
+{
+"file": "audio/es/alvaro/job-5.mp3",
+"voice": "es-ES-AlvaroNeural",
+"text": "A veces soy demasiado perfeccionista."
+},
+{
+"file": "audio/es/alvaro/reno-0.mp3",
+"voice": "es-ES-AlvaroNeural",
+"text": "Por fin estamos reformando la cocina."
+},
+{
+"file": "audio/es/alvaro/reno-1.mp3",
+"voice": "es-ES-AlvaroNeural",
+"text": "Primero hay que quitar los azulejos viejos."
+},
+{
+"file": "audio/es/alvaro/reno-2.mp3",
+"voice": "es-ES-AlvaroNeural",
+"text": "¿Cuánto cuesta el fregadero nuevo?"
+},
+{
+"file": "audio/es/alvaro/reno-3.mp3",
+"voice": "es-ES-AlvaroNeural",
+"text": "El electricista viene el martes."
+},
+{
+"file": "audio/es/alvaro/reno-4.mp3",
+"voice": "es-ES-AlvaroNeural",
+"text": "Cubre el suelo antes de pintar."
+},
+{
+"file": "audio/es/alvaro/reno-5.mp3",
+"voice": "es-ES-AlvaroNeural",
+"text": "Tardamos dos semanas más de lo previsto."
+},
+{
+"file": "audio/fr/denise/cafe-0.mp3",
+"voice": "fr-FR-DeniseNeural",
+"text": "Bonjour, un café crème, s'il vous plaît."
+},
+{
+"file": "audio/fr/denise/cafe-1.mp3",
+"voice": "fr-FR-DeniseNeural",
+"text": "Sur place ou à emporter ?"
+},
+{
+"file": "audio/fr/denise/cafe-2.mp3",
+"voice": "fr-FR-DeniseNeural",
+"text": "Sur place, merci."
+},
+{
+"file": "audio/fr/denise/cafe-3.mp3",
+"voice": "fr-FR-DeniseNeural",
+"text": "Et avec ceci ?"
+},
+{
+"file": "audio/fr/denise/cafe-4.mp3",
+"voice": "fr-FR-DeniseNeural",
+"text": "Un croissant aussi, s'il vous plaît."
+},
+{
+"file": "audio/fr/denise/cafe-5.mp3",
+"voice": "fr-FR-DeniseNeural",
+"text": "Ça fait quatre euros."
+},
+{
+"file": "audio/fr/denise/shop-0.mp3",
+"voice": "fr-FR-DeniseNeural",
+"text": "Où est le lait ?"
+},
+{
+"file": "audio/fr/denise/shop-1.mp3",
+"voice": "fr-FR-DeniseNeural",
+"text": "Il est dans le dernier rayon."
+},
+{
+"file": "audio/fr/denise/shop-2.mp3",
+"voice": "fr-FR-DeniseNeural",
+"text": "Vous avez un plus grand sac ?"
+},
+{
+"file": "audio/fr/denise/shop-3.mp3",
+"voice": "fr-FR-DeniseNeural",
+"text": "Ces pommes sont très fraîches."
+},
+{
+"file": "audio/fr/denise/shop-4.mp3",
+"voice": "fr-FR-DeniseNeural",
+"text": "Le ticket, s'il vous plaît."
+},
+{
+"file": "audio/fr/denise/shop-5.mp3",
+"voice": "fr-FR-DeniseNeural",
+"text": "À la semaine prochaine !"
+},
+{
+"file": "audio/fr/denise/office-0.mp3",
+"voice": "fr-FR-DeniseNeural",
+"text": "Je me suis trompé d'étage."
+},
+{
+"file": "audio/fr/denise/office-1.mp3",
+"voice": "fr-FR-DeniseNeural",
+"text": "Ici, c'est le cinquième, pas le sixième."
+},
+{
+"file": "audio/fr/denise/office-2.mp3",
+"voice": "fr-FR-DeniseNeural",
+"text": "Pardon, c'est bien l'équipe marketing ?"
+},
+{
+"file": "audio/fr/denise/office-3.mp3",
+"voice": "fr-FR-DeniseNeural",
+"text": "Non, ils ont déménagé la semaine dernière."
+},
+{
+"file": "audio/fr/denise/office-4.mp3",
+"voice": "fr-FR-DeniseNeural",
+"text": "Cette fois, je prends l'escalier."
+},
+{
+"file": "audio/fr/denise/office-5.mp3",
+"voice": "fr-FR-DeniseNeural",
+"text": "Bonne journée à tous !"
+},
+{
+"file": "audio/fr/denise/paris-0.mp3",
+"voice": "fr-FR-DeniseNeural",
+"text": "Excusez-moi, où est la station de métro ?"
+},
+{
+"file": "audio/fr/denise/paris-1.mp3",
+"voice": "fr-FR-DeniseNeural",
+"text": "C'est au bout de la rue, à gauche."
+},
+{
+"file": "audio/fr/denise/paris-2.mp3",
+"voice": "fr-FR-DeniseNeural",
+"text": "C'est loin à pied ?"
+},
+{
+"file": "audio/fr/denise/paris-3.mp3",
+"voice": "fr-FR-DeniseNeural",
+"text": "Non, environ dix minutes."
+},
+{
+"file": "audio/fr/denise/paris-4.mp3",
+"voice": "fr-FR-DeniseNeural",
+"text": "Merci beaucoup, vous êtes très gentil."
+},
+{
+"file": "audio/fr/denise/paris-5.mp3",
+"voice": "fr-FR-DeniseNeural",
+"text": "Paris est magnifique la nuit."
+},
+{
+"file": "audio/fr/denise/resto-0.mp3",
+"voice": "fr-FR-DeniseNeural",
+"text": "Une table pour deux, s'il vous plaît."
+},
+{
+"file": "audio/fr/denise/resto-1.mp3",
+"voice": "fr-FR-DeniseNeural",
+"text": "Qu'est-ce que vous nous conseillez ?"
+},
+{
+"file": "audio/fr/denise/resto-2.mp3",
+"voice": "fr-FR-DeniseNeural",
+"text": "Le plat du jour est excellent."
+},
+{
+"file": "audio/fr/denise/resto-3.mp3",
+"voice": "fr-FR-DeniseNeural",
+"text": "Je vais prendre le poisson."
+},
+{
+"file": "audio/fr/denise/resto-4.mp3",
+"voice": "fr-FR-DeniseNeural",
+"text": "L'addition, s'il vous plaît."
+},
+{
+"file": "audio/fr/denise/resto-5.mp3",
+"voice": "fr-FR-DeniseNeural",
+"text": "C'était vraiment délicieux."
+},
+{
+"file": "audio/fr/denise/doc-0.mp3",
+"voice": "fr-FR-DeniseNeural",
+"text": "J'ai mal à la tête depuis lundi."
+},
+{
+"file": "audio/fr/denise/doc-1.mp3",
+"voice": "fr-FR-DeniseNeural",
+"text": "Vous avez de la fièvre ?"
+},
+{
+"file": "audio/fr/denise/doc-2.mp3",
+"voice": "fr-FR-DeniseNeural",
+"text": "Prenez un comprimé après chaque repas."
+},
+{
+"file": "audio/fr/denise/doc-3.mp3",
+"voice": "fr-FR-DeniseNeural",
+"text": "Il faut boire plus d'eau."
+},
+{
+"file": "audio/fr/denise/doc-4.mp3",
+"voice": "fr-FR-DeniseNeural",
+"text": "Revenez si ça ne va pas mieux."
+},
+{
+"file": "audio/fr/denise/doc-5.mp3",
+"voice": "fr-FR-DeniseNeural",
+"text": "Merci, je me sens déjà mieux."
+},
+{
+"file": "audio/fr/denise/home-0.mp3",
+"voice": "fr-FR-DeniseNeural",
+"text": "Ma fille veut des crêpes au petit déjeuner."
+},
+{
+"file": "audio/fr/denise/home-1.mp3",
+"voice": "fr-FR-DeniseNeural",
+"text": "Le bébé dort encore."
+},
+{
+"file": "audio/fr/denise/home-2.mp3",
+"voice": "fr-FR-DeniseNeural",
+"text": "On va au parc après le déjeuner."
+},
+{
+"file": "audio/fr/denise/home-3.mp3",
+"voice": "fr-FR-DeniseNeural",
+"text": "N'oublie pas ton bonnet."
+},
+{
+"file": "audio/fr/denise/home-4.mp3",
+"voice": "fr-FR-DeniseNeural",
+"text": "Le chat est encore sur mon ordinateur."
+},
+{
+"file": "audio/fr/denise/home-5.mp3",
+"voice": "fr-FR-DeniseNeural",
+"text": "C'était une journée calme et heureuse."
+},
+{
+"file": "audio/fr/denise/air-0.mp3",
+"voice": "fr-FR-DeniseNeural",
+"text": "J'ai raté ma correspondance."
+},
+{
+"file": "audio/fr/denise/air-1.mp3",
+"voice": "fr-FR-DeniseNeural",
+"text": "Pouvez-vous me mettre sur le prochain vol ?"
+},
+{
+"file": "audio/fr/denise/air-2.mp3",
+"voice": "fr-FR-DeniseNeural",
+"text": "Il reste une place à dix-huit heures."
+},
+{
+"file": "audio/fr/denise/air-3.mp3",
+"voice": "fr-FR-DeniseNeural",
+"text": "Est-ce que mes bagages suivront ?"
+},
+{
+"file": "audio/fr/denise/air-4.mp3",
+"voice": "fr-FR-DeniseNeural",
+"text": "Gardez votre carte d'embarquement."
+},
+{
+"file": "audio/fr/denise/air-5.mp3",
+"voice": "fr-FR-DeniseNeural",
+"text": "Bon, j'ai le temps de dîner maintenant."
+},
+{
+"file": "audio/fr/denise/job-0.mp3",
+"voice": "fr-FR-DeniseNeural",
+"text": "Parlez-moi un peu de vous."
+},
+{
+"file": "audio/fr/denise/job-1.mp3",
+"voice": "fr-FR-DeniseNeural",
+"text": "Je suis designer depuis six ans."
+},
+{
+"file": "audio/fr/denise/job-2.mp3",
+"voice": "fr-FR-DeniseNeural",
+"text": "Pourquoi voulez-vous nous rejoindre ?"
+},
+{
+"file": "audio/fr/denise/job-3.mp3",
+"voice": "fr-FR-DeniseNeural",
+"text": "J'aime créer des produits utiles."
+},
+{
+"file": "audio/fr/denise/job-4.mp3",
+"voice": "fr-FR-DeniseNeural",
+"text": "Quel est votre plus grand défaut ?"
+},
+{
+"file": "audio/fr/denise/job-5.mp3",
+"voice": "fr-FR-DeniseNeural",
+"text": "Je suis parfois trop perfectionniste."
+},
+{
+"file": "audio/fr/denise/reno-0.mp3",
+"voice": "fr-FR-DeniseNeural",
+"text": "On refait enfin la cuisine."
+},
+{
+"file": "audio/fr/denise/reno-1.mp3",
+"voice": "fr-FR-DeniseNeural",
+"text": "Il faut d'abord enlever le vieux carrelage."
+},
+{
+"file": "audio/fr/denise/reno-2.mp3",
+"voice": "fr-FR-DeniseNeural",
+"text": "Combien coûte le nouvel évier ?"
+},
+{
+"file": "audio/fr/denise/reno-3.mp3",
+"voice": "fr-FR-DeniseNeural",
+"text": "L'électricien passe mardi."
+},
+{
+"file": "audio/fr/denise/reno-4.mp3",
+"voice": "fr-FR-DeniseNeural",
+"text": "Couvre le sol avant de peindre."
+},
+{
+"file": "audio/fr/denise/reno-5.mp3",
+"voice": "fr-FR-DeniseNeural",
+"text": "Ça a pris deux semaines de plus que prévu."
+},
+{
+"file": "audio/fr/henri/cafe-0.mp3",
+"voice": "fr-FR-HenriNeural",
+"text": "Bonjour, un café crème, s'il vous plaît."
+},
+{
+"file": "audio/fr/henri/cafe-1.mp3",
+"voice": "fr-FR-HenriNeural",
+"text": "Sur place ou à emporter ?"
+},
+{
+"file": "audio/fr/henri/cafe-2.mp3",
+"voice": "fr-FR-HenriNeural",
+"text": "Sur place, merci."
+},
+{
+"file": "audio/fr/henri/cafe-3.mp3",
+"voice": "fr-FR-HenriNeural",
+"text": "Et avec ceci ?"
+},
+{
+"file": "audio/fr/henri/cafe-4.mp3",
+"voice": "fr-FR-HenriNeural",
+"text": "Un croissant aussi, s'il vous plaît."
+},
+{
+"file": "audio/fr/henri/cafe-5.mp3",
+"voice": "fr-FR-HenriNeural",
+"text": "Ça fait quatre euros."
+},
+{
+"file": "audio/fr/henri/shop-0.mp3",
+"voice": "fr-FR-HenriNeural",
+"text": "Où est le lait ?"
+},
+{
+"file": "audio/fr/henri/shop-1.mp3",
+"voice": "fr-FR-HenriNeural",
+"text": "Il est dans le dernier rayon."
+},
+{
+"file": "audio/fr/henri/shop-2.mp3",
+"voice": "fr-FR-HenriNeural",
+"text": "Vous avez un plus grand sac ?"
+},
+{
+"file": "audio/fr/henri/shop-3.mp3",
+"voice": "fr-FR-HenriNeural",
+"text": "Ces pommes sont très fraîches."
+},
+{
+"file": "audio/fr/henri/shop-4.mp3",
+"voice": "fr-FR-HenriNeural",
+"text": "Le ticket, s'il vous plaît."
+},
+{
+"file": "audio/fr/henri/shop-5.mp3",
+"voice": "fr-FR-HenriNeural",
+"text": "À la semaine prochaine !"
+},
+{
+"file": "audio/fr/henri/office-0.mp3",
+"voice": "fr-FR-HenriNeural",
+"text": "Je me suis trompé d'étage."
+},
+{
+"file": "audio/fr/henri/office-1.mp3",
+"voice": "fr-FR-HenriNeural",
+"text": "Ici, c'est le cinquième, pas le sixième."
+},
+{
+"file": "audio/fr/henri/office-2.mp3",
+"voice": "fr-FR-HenriNeural",
+"text": "Pardon, c'est bien l'équipe marketing ?"
+},
+{
+"file": "audio/fr/henri/office-3.mp3",
+"voice": "fr-FR-HenriNeural",
+"text": "Non, ils ont déménagé la semaine dernière."
+},
+{
+"file": "audio/fr/henri/office-4.mp3",
+"voice": "fr-FR-HenriNeural",
+"text": "Cette fois, je prends l'escalier."
+},
+{
+"file": "audio/fr/henri/office-5.mp3",
+"voice": "fr-FR-HenriNeural",
+"text": "Bonne journée à tous !"
+},
+{
+"file": "audio/fr/henri/paris-0.mp3",
+"voice": "fr-FR-HenriNeural",
+"text": "Excusez-moi, où est la station de métro ?"
+},
+{
+"file": "audio/fr/henri/paris-1.mp3",
+"voice": "fr-FR-HenriNeural",
+"text": "C'est au bout de la rue, à gauche."
+},
+{
+"file": "audio/fr/henri/paris-2.mp3",
+"voice": "fr-FR-HenriNeural",
+"text": "C'est loin à pied ?"
+},
+{
+"file": "audio/fr/henri/paris-3.mp3",
+"voice": "fr-FR-HenriNeural",
+"text": "Non, environ dix minutes."
+},
+{
+"file": "audio/fr/henri/paris-4.mp3",
+"voice": "fr-FR-HenriNeural",
+"text": "Merci beaucoup, vous êtes très gentil."
+},
+{
+"file": "audio/fr/henri/paris-5.mp3",
+"voice": "fr-FR-HenriNeural",
+"text": "Paris est magnifique la nuit."
+},
+{
+"file": "audio/fr/henri/resto-0.mp3",
+"voice": "fr-FR-HenriNeural",
+"text": "Une table pour deux, s'il vous plaît."
+},
+{
+"file": "audio/fr/henri/resto-1.mp3",
+"voice": "fr-FR-HenriNeural",
+"text": "Qu'est-ce que vous nous conseillez ?"
+},
+{
+"file": "audio/fr/henri/resto-2.mp3",
+"voice": "fr-FR-HenriNeural",
+"text": "Le plat du jour est excellent."
+},
+{
+"file": "audio/fr/henri/resto-3.mp3",
+"voice": "fr-FR-HenriNeural",
+"text": "Je vais prendre le poisson."
+},
+{
+"file": "audio/fr/henri/resto-4.mp3",
+"voice": "fr-FR-HenriNeural",
+"text": "L'addition, s'il vous plaît."
+},
+{
+"file": "audio/fr/henri/resto-5.mp3",
+"voice": "fr-FR-HenriNeural",
+"text": "C'était vraiment délicieux."
+},
+{
+"file": "audio/fr/henri/doc-0.mp3",
+"voice": "fr-FR-HenriNeural",
+"text": "J'ai mal à la tête depuis lundi."
+},
+{
+"file": "audio/fr/henri/doc-1.mp3",
+"voice": "fr-FR-HenriNeural",
+"text": "Vous avez de la fièvre ?"
+},
+{
+"file": "audio/fr/henri/doc-2.mp3",
+"voice": "fr-FR-HenriNeural",
+"text": "Prenez un comprimé après chaque repas."
+},
+{
+"file": "audio/fr/henri/doc-3.mp3",
+"voice": "fr-FR-HenriNeural",
+"text": "Il faut boire plus d'eau."
+},
+{
+"file": "audio/fr/henri/doc-4.mp3",
+"voice": "fr-FR-HenriNeural",
+"text": "Revenez si ça ne va pas mieux."
+},
+{
+"file": "audio/fr/henri/doc-5.mp3",
+"voice": "fr-FR-HenriNeural",
+"text": "Merci, je me sens déjà mieux."
+},
+{
+"file": "audio/fr/henri/home-0.mp3",
+"voice": "fr-FR-HenriNeural",
+"text": "Ma fille veut des crêpes au petit déjeuner."
+},
+{
+"file": "audio/fr/henri/home-1.mp3",
+"voice": "fr-FR-HenriNeural",
+"text": "Le bébé dort encore."
+},
+{
+"file": "audio/fr/henri/home-2.mp3",
+"voice": "fr-FR-HenriNeural",
+"text": "On va au parc après le déjeuner."
+},
+{
+"file": "audio/fr/henri/home-3.mp3",
+"voice": "fr-FR-HenriNeural",
+"text": "N'oublie pas ton bonnet."
+},
+{
+"file": "audio/fr/henri/home-4.mp3",
+"voice": "fr-FR-HenriNeural",
+"text": "Le chat est encore sur mon ordinateur."
+},
+{
+"file": "audio/fr/henri/home-5.mp3",
+"voice": "fr-FR-HenriNeural",
+"text": "C'était une journée calme et heureuse."
+},
+{
+"file": "audio/fr/henri/air-0.mp3",
+"voice": "fr-FR-HenriNeural",
+"text": "J'ai raté ma correspondance."
+},
+{
+"file": "audio/fr/henri/air-1.mp3",
+"voice": "fr-FR-HenriNeural",
+"text": "Pouvez-vous me mettre sur le prochain vol ?"
+},
+{
+"file": "audio/fr/henri/air-2.mp3",
+"voice": "fr-FR-HenriNeural",
+"text": "Il reste une place à dix-huit heures."
+},
+{
+"file": "audio/fr/henri/air-3.mp3",
+"voice": "fr-FR-HenriNeural",
+"text": "Est-ce que mes bagages suivront ?"
+},
+{
+"file": "audio/fr/henri/air-4.mp3",
+"voice": "fr-FR-HenriNeural",
+"text": "Gardez votre carte d'embarquement."
+},
+{
+"file": "audio/fr/henri/air-5.mp3",
+"voice": "fr-FR-HenriNeural",
+"text": "Bon, j'ai le temps de dîner maintenant."
+},
+{
+"file": "audio/fr/henri/job-0.mp3",
+"voice": "fr-FR-HenriNeural",
+"text": "Parlez-moi un peu de vous."
+},
+{
+"file": "audio/fr/henri/job-1.mp3",
+"voice": "fr-FR-HenriNeural",
+"text": "Je suis designer depuis six ans."
+},
+{
+"file": "audio/fr/henri/job-2.mp3",
+"voice": "fr-FR-HenriNeural",
+"text": "Pourquoi voulez-vous nous rejoindre ?"
+},
+{
+"file": "audio/fr/henri/job-3.mp3",
+"voice": "fr-FR-HenriNeural",
+"text": "J'aime créer des produits utiles."
+},
+{
+"file": "audio/fr/henri/job-4.mp3",
+"voice": "fr-FR-HenriNeural",
+"text": "Quel est votre plus grand défaut ?"
+},
+{
+"file": "audio/fr/henri/job-5.mp3",
+"voice": "fr-FR-HenriNeural",
+"text": "Je suis parfois trop perfectionniste."
+},
+{
+"file": "audio/fr/henri/reno-0.mp3",
+"voice": "fr-FR-HenriNeural",
+"text": "On refait enfin la cuisine."
+},
+{
+"file": "audio/fr/henri/reno-1.mp3",
+"voice": "fr-FR-HenriNeural",
+"text": "Il faut d'abord enlever le vieux carrelage."
+},
+{
+"file": "audio/fr/henri/reno-2.mp3",
+"voice": "fr-FR-HenriNeural",
+"text": "Combien coûte le nouvel évier ?"
+},
+{
+"file": "audio/fr/henri/reno-3.mp3",
+"voice": "fr-FR-HenriNeural",
+"text": "L'électricien passe mardi."
+},
+{
+"file": "audio/fr/henri/reno-4.mp3",
+"voice": "fr-FR-HenriNeural",
+"text": "Couvre le sol avant de peindre."
+},
+{
+"file": "audio/fr/henri/reno-5.mp3",
+"voice": "fr-FR-HenriNeural",
+"text": "Ça a pris deux semaines de plus que prévu."
+},
+{
+"file": "audio/de/katja/cafe-0.mp3",
+"voice": "de-DE-KatjaNeural",
+"text": "Hallo, einen Kaffee, bitte."
+},
+{
+"file": "audio/de/katja/cafe-1.mp3",
+"voice": "de-DE-KatjaNeural",
+"text": "Zum Mitnehmen oder hier trinken?"
+},
+{
+"file": "audio/de/katja/cafe-2.mp3",
+"voice": "de-DE-KatjaNeural",
+"text": "Hier, bitte."
+},
+{
+"file": "audio/de/katja/cafe-3.mp3",
+"voice": "de-DE-KatjaNeural",
+"text": "Möchten Sie noch etwas?"
+},
+{
+"file": "audio/de/katja/cafe-4.mp3",
+"voice": "de-DE-KatjaNeural",
+"text": "Ja, ein Stück Apfelkuchen."
+},
+{
+"file": "audio/de/katja/cafe-5.mp3",
+"voice": "de-DE-KatjaNeural",
+"text": "Das macht fünf Euro."
+},
+{
+"file": "audio/de/katja/shop-0.mp3",
+"voice": "de-DE-KatjaNeural",
+"text": "Wo finde ich die Milch?"
+},
+{
+"file": "audio/de/katja/shop-1.mp3",
+"voice": "de-DE-KatjaNeural",
+"text": "Sie ist im letzten Gang."
+},
+{
+"file": "audio/de/katja/shop-2.mp3",
+"voice": "de-DE-KatjaNeural",
+"text": "Haben Sie eine größere Tüte?"
+},
+{
+"file": "audio/de/katja/shop-3.mp3",
+"voice": "de-DE-KatjaNeural",
+"text": "Diese Äpfel sind sehr frisch."
+},
+{
+"file": "audio/de/katja/shop-4.mp3",
+"voice": "de-DE-KatjaNeural",
+"text": "Den Kassenbon, bitte."
+},
+{
+"file": "audio/de/katja/shop-5.mp3",
+"voice": "de-DE-KatjaNeural",
+"text": "Bis nächste Woche!"
+},
+{
+"file": "audio/de/katja/office-0.mp3",
+"voice": "de-DE-KatjaNeural",
+"text": "Ich bin im falschen Stock."
+},
+{
+"file": "audio/de/katja/office-1.mp3",
+"voice": "de-DE-KatjaNeural",
+"text": "Das ist der fünfte, nicht der sechste."
+},
+{
+"file": "audio/de/katja/office-2.mp3",
+"voice": "de-DE-KatjaNeural",
+"text": "Entschuldigung, ist das das Marketing?"
+},
+{
+"file": "audio/de/katja/office-3.mp3",
+"voice": "de-DE-KatjaNeural",
+"text": "Nein, sie sind letzte Woche umgezogen."
+},
+{
+"file": "audio/de/katja/office-4.mp3",
+"voice": "de-DE-KatjaNeural",
+"text": "Diesmal nehme ich die Treppe."
+},
+{
+"file": "audio/de/katja/office-5.mp3",
+"voice": "de-DE-KatjaNeural",
+"text": "Guten Morgen zusammen!"
+},
+{
+"file": "audio/de/katja/bahn-0.mp3",
+"voice": "de-DE-KatjaNeural",
+"text": "Wann fährt der nächste Zug nach Berlin?"
+},
+{
+"file": "audio/de/katja/bahn-1.mp3",
+"voice": "de-DE-KatjaNeural",
+"text": "Um halb neun von Gleis drei."
+},
+{
+"file": "audio/de/katja/bahn-2.mp3",
+"voice": "de-DE-KatjaNeural",
+"text": "Der Zug hat leider Verspätung."
+},
+{
+"file": "audio/de/katja/bahn-3.mp3",
+"voice": "de-DE-KatjaNeural",
+"text": "Muss ich umsteigen?"
+},
+{
+"file": "audio/de/katja/bahn-4.mp3",
+"voice": "de-DE-KatjaNeural",
+"text": "Ja, in Leipzig."
+},
+{
+"file": "audio/de/katja/bahn-5.mp3",
+"voice": "de-DE-KatjaNeural",
+"text": "Vielen Dank und schönen Tag noch!"
+},
+{
+"file": "audio/de/katja/berlin-0.mp3",
+"voice": "de-DE-KatjaNeural",
+"text": "Wie komme ich zum Brandenburger Tor?"
+},
+{
+"file": "audio/de/katja/berlin-1.mp3",
+"voice": "de-DE-KatjaNeural",
+"text": "Nehmen Sie die U-Bahn und steigen Sie hier aus."
+},
+{
+"file": "audio/de/katja/berlin-2.mp3",
+"voice": "de-DE-KatjaNeural",
+"text": "Ist es zu Fuß weit?"
+},
+{
+"file": "audio/de/katja/berlin-3.mp3",
+"voice": "de-DE-KatjaNeural",
+"text": "Ungefähr zwanzig Minuten geradeaus."
+},
+{
+"file": "audio/de/katja/berlin-4.mp3",
+"voice": "de-DE-KatjaNeural",
+"text": "Danke für Ihre Hilfe."
+},
+{
+"file": "audio/de/katja/berlin-5.mp3",
+"voice": "de-DE-KatjaNeural",
+"text": "Die Stadt ist nachts wunderschön."
+},
+{
+"file": "audio/de/katja/doc-0.mp3",
+"voice": "de-DE-KatjaNeural",
+"text": "Ich habe seit Montag Kopfschmerzen."
+},
+{
+"file": "audio/de/katja/doc-1.mp3",
+"voice": "de-DE-KatjaNeural",
+"text": "Haben Sie Fieber?"
+},
+{
+"file": "audio/de/katja/doc-2.mp3",
+"voice": "de-DE-KatjaNeural",
+"text": "Nehmen Sie nach jedem Essen eine Tablette."
+},
+{
+"file": "audio/de/katja/doc-3.mp3",
+"voice": "de-DE-KatjaNeural",
+"text": "Sie sollten mehr Wasser trinken."
+},
+{
+"file": "audio/de/katja/doc-4.mp3",
+"voice": "de-DE-KatjaNeural",
+"text": "Kommen Sie wieder, wenn es schlimmer wird."
+},
+{
+"file": "audio/de/katja/doc-5.mp3",
+"voice": "de-DE-KatjaNeural",
+"text": "Danke, es geht mir schon besser."
+},
+{
+"file": "audio/de/katja/home-0.mp3",
+"voice": "de-DE-KatjaNeural",
+"text": "Meine Tochter will Pfannkuchen zum Frühstück."
+},
+{
+"file": "audio/de/katja/home-1.mp3",
+"voice": "de-DE-KatjaNeural",
+"text": "Das Baby schläft noch."
+},
+{
+"file": "audio/de/katja/home-2.mp3",
+"voice": "de-DE-KatjaNeural",
+"text": "Gehen wir nach dem Mittagessen in den Park."
+},
+{
+"file": "audio/de/katja/home-3.mp3",
+"voice": "de-DE-KatjaNeural",
+"text": "Vergiss deine Mütze nicht."
+},
+{
+"file": "audio/de/katja/home-4.mp3",
+"voice": "de-DE-KatjaNeural",
+"text": "Die Katze sitzt schon wieder auf meinem Laptop."
+},
+{
+"file": "audio/de/katja/home-5.mp3",
+"voice": "de-DE-KatjaNeural",
+"text": "Es war ein ruhiger und schöner Tag."
+},
+{
+"file": "audio/de/katja/air-0.mp3",
+"voice": "de-DE-KatjaNeural",
+"text": "Ich habe meinen Anschlussflug verpasst."
+},
+{
+"file": "audio/de/katja/air-1.mp3",
+"voice": "de-DE-KatjaNeural",
+"text": "Können Sie mich auf den nächsten Flug buchen?"
+},
+{
+"file": "audio/de/katja/air-2.mp3",
+"voice": "de-DE-KatjaNeural",
+"text": "Es gibt noch einen Platz um achtzehn Uhr."
+},
+{
+"file": "audio/de/katja/air-3.mp3",
+"voice": "de-DE-KatjaNeural",
+"text": "Wird mein Gepäck automatisch umgeladen?"
+},
+{
+"file": "audio/de/katja/air-4.mp3",
+"voice": "de-DE-KatjaNeural",
+"text": "Behalten Sie bitte Ihre Bordkarte."
+},
+{
+"file": "audio/de/katja/air-5.mp3",
+"voice": "de-DE-KatjaNeural",
+"text": "Jetzt habe ich Zeit zum Abendessen."
+},
+{
+"file": "audio/de/katja/job-0.mp3",
+"voice": "de-DE-KatjaNeural",
+"text": "Erzählen Sie mir etwas über sich."
+},
+{
+"file": "audio/de/katja/job-1.mp3",
+"voice": "de-DE-KatjaNeural",
+"text": "Ich arbeite seit sechs Jahren als Designerin."
+},
+{
+"file": "audio/de/katja/job-2.mp3",
+"voice": "de-DE-KatjaNeural",
+"text": "Warum möchten Sie bei uns arbeiten?"
+},
+{
+"file": "audio/de/katja/job-3.mp3",
+"voice": "de-DE-KatjaNeural",
+"text": "Ich entwickle gern nützliche Produkte."
+},
+{
+"file": "audio/de/katja/job-4.mp3",
+"voice": "de-DE-KatjaNeural",
+"text": "Was ist Ihre größte Schwäche?"
+},
+{
+"file": "audio/de/katja/job-5.mp3",
+"voice": "de-DE-KatjaNeural",
+"text": "Ich bin manchmal zu genau."
+},
+{
+"file": "audio/de/katja/reno-0.mp3",
+"voice": "de-DE-KatjaNeural",
+"text": "Wir renovieren endlich die Küche."
+},
+{
+"file": "audio/de/katja/reno-1.mp3",
+"voice": "de-DE-KatjaNeural",
+"text": "Zuerst müssen die alten Fliesen weg."
+},
+{
+"file": "audio/de/katja/reno-2.mp3",
+"voice": "de-DE-KatjaNeural",
+"text": "Was kostet die neue Spüle?"
+},
+{
+"file": "audio/de/katja/reno-3.mp3",
+"voice": "de-DE-KatjaNeural",
+"text": "Der Elektriker kommt am Dienstag."
+},
+{
+"file": "audio/de/katja/reno-4.mp3",
+"voice": "de-DE-KatjaNeural",
+"text": "Deck bitte den Boden ab, bevor du streichst."
+},
+{
+"file": "audio/de/katja/reno-5.mp3",
+"voice": "de-DE-KatjaNeural",
+"text": "Es hat zwei Wochen länger gedauert als geplant."
+},
+{
+"file": "audio/de/conrad/cafe-0.mp3",
+"voice": "de-DE-ConradNeural",
+"text": "Hallo, einen Kaffee, bitte."
+},
+{
+"file": "audio/de/conrad/cafe-1.mp3",
+"voice": "de-DE-ConradNeural",
+"text": "Zum Mitnehmen oder hier trinken?"
+},
+{
+"file": "audio/de/conrad/cafe-2.mp3",
+"voice": "de-DE-ConradNeural",
+"text": "Hier, bitte."
+},
+{
+"file": "audio/de/conrad/cafe-3.mp3",
+"voice": "de-DE-ConradNeural",
+"text": "Möchten Sie noch etwas?"
+},
+{
+"file": "audio/de/conrad/cafe-4.mp3",
+"voice": "de-DE-ConradNeural",
+"text": "Ja, ein Stück Apfelkuchen."
+},
+{
+"file": "audio/de/conrad/cafe-5.mp3",
+"voice": "de-DE-ConradNeural",
+"text": "Das macht fünf Euro."
+},
+{
+"file": "audio/de/conrad/shop-0.mp3",
+"voice": "de-DE-ConradNeural",
+"text": "Wo finde ich die Milch?"
+},
+{
+"file": "audio/de/conrad/shop-1.mp3",
+"voice": "de-DE-ConradNeural",
+"text": "Sie ist im letzten Gang."
+},
+{
+"file": "audio/de/conrad/shop-2.mp3",
+"voice": "de-DE-ConradNeural",
+"text": "Haben Sie eine größere Tüte?"
+},
+{
+"file": "audio/de/conrad/shop-3.mp3",
+"voice": "de-DE-ConradNeural",
+"text": "Diese Äpfel sind sehr frisch."
+},
+{
+"file": "audio/de/conrad/shop-4.mp3",
+"voice": "de-DE-ConradNeural",
+"text": "Den Kassenbon, bitte."
+},
+{
+"file": "audio/de/conrad/shop-5.mp3",
+"voice": "de-DE-ConradNeural",
+"text": "Bis nächste Woche!"
+},
+{
+"file": "audio/de/conrad/office-0.mp3",
+"voice": "de-DE-ConradNeural",
+"text": "Ich bin im falschen Stock."
+},
+{
+"file": "audio/de/conrad/office-1.mp3",
+"voice": "de-DE-ConradNeural",
+"text": "Das ist der fünfte, nicht der sechste."
+},
+{
+"file": "audio/de/conrad/office-2.mp3",
+"voice": "de-DE-ConradNeural",
+"text": "Entschuldigung, ist das das Marketing?"
+},
+{
+"file": "audio/de/conrad/office-3.mp3",
+"voice": "de-DE-ConradNeural",
+"text": "Nein, sie sind letzte Woche umgezogen."
+},
+{
+"file": "audio/de/conrad/office-4.mp3",
+"voice": "de-DE-ConradNeural",
+"text": "Diesmal nehme ich die Treppe."
+},
+{
+"file": "audio/de/conrad/office-5.mp3",
+"voice": "de-DE-ConradNeural",
+"text": "Guten Morgen zusammen!"
+},
+{
+"file": "audio/de/conrad/bahn-0.mp3",
+"voice": "de-DE-ConradNeural",
+"text": "Wann fährt der nächste Zug nach Berlin?"
+},
+{
+"file": "audio/de/conrad/bahn-1.mp3",
+"voice": "de-DE-ConradNeural",
+"text": "Um halb neun von Gleis drei."
+},
+{
+"file": "audio/de/conrad/bahn-2.mp3",
+"voice": "de-DE-ConradNeural",
+"text": "Der Zug hat leider Verspätung."
+},
+{
+"file": "audio/de/conrad/bahn-3.mp3",
+"voice": "de-DE-ConradNeural",
+"text": "Muss ich umsteigen?"
+},
+{
+"file": "audio/de/conrad/bahn-4.mp3",
+"voice": "de-DE-ConradNeural",
+"text": "Ja, in Leipzig."
+},
+{
+"file": "audio/de/conrad/bahn-5.mp3",
+"voice": "de-DE-ConradNeural",
+"text": "Vielen Dank und schönen Tag noch!"
+},
+{
+"file": "audio/de/conrad/berlin-0.mp3",
+"voice": "de-DE-ConradNeural",
+"text": "Wie komme ich zum Brandenburger Tor?"
+},
+{
+"file": "audio/de/conrad/berlin-1.mp3",
+"voice": "de-DE-ConradNeural",
+"text": "Nehmen Sie die U-Bahn und steigen Sie hier aus."
+},
+{
+"file": "audio/de/conrad/berlin-2.mp3",
+"voice": "de-DE-ConradNeural",
+"text": "Ist es zu Fuß weit?"
+},
+{
+"file": "audio/de/conrad/berlin-3.mp3",
+"voice": "de-DE-ConradNeural",
+"text": "Ungefähr zwanzig Minuten geradeaus."
+},
+{
+"file": "audio/de/conrad/berlin-4.mp3",
+"voice": "de-DE-ConradNeural",
+"text": "Danke für Ihre Hilfe."
+},
+{
+"file": "audio/de/conrad/berlin-5.mp3",
+"voice": "de-DE-ConradNeural",
+"text": "Die Stadt ist nachts wunderschön."
+},
+{
+"file": "audio/de/conrad/doc-0.mp3",
+"voice": "de-DE-ConradNeural",
+"text": "Ich habe seit Montag Kopfschmerzen."
+},
+{
+"file": "audio/de/conrad/doc-1.mp3",
+"voice": "de-DE-ConradNeural",
+"text": "Haben Sie Fieber?"
+},
+{
+"file": "audio/de/conrad/doc-2.mp3",
+"voice": "de-DE-ConradNeural",
+"text": "Nehmen Sie nach jedem Essen eine Tablette."
+},
+{
+"file": "audio/de/conrad/doc-3.mp3",
+"voice": "de-DE-ConradNeural",
+"text": "Sie sollten mehr Wasser trinken."
+},
+{
+"file": "audio/de/conrad/doc-4.mp3",
+"voice": "de-DE-ConradNeural",
+"text": "Kommen Sie wieder, wenn es schlimmer wird."
+},
+{
+"file": "audio/de/conrad/doc-5.mp3",
+"voice": "de-DE-ConradNeural",
+"text": "Danke, es geht mir schon besser."
+},
+{
+"file": "audio/de/conrad/home-0.mp3",
+"voice": "de-DE-ConradNeural",
+"text": "Meine Tochter will Pfannkuchen zum Frühstück."
+},
+{
+"file": "audio/de/conrad/home-1.mp3",
+"voice": "de-DE-ConradNeural",
+"text": "Das Baby schläft noch."
+},
+{
+"file": "audio/de/conrad/home-2.mp3",
+"voice": "de-DE-ConradNeural",
+"text": "Gehen wir nach dem Mittagessen in den Park."
+},
+{
+"file": "audio/de/conrad/home-3.mp3",
+"voice": "de-DE-ConradNeural",
+"text": "Vergiss deine Mütze nicht."
+},
+{
+"file": "audio/de/conrad/home-4.mp3",
+"voice": "de-DE-ConradNeural",
+"text": "Die Katze sitzt schon wieder auf meinem Laptop."
+},
+{
+"file": "audio/de/conrad/home-5.mp3",
+"voice": "de-DE-ConradNeural",
+"text": "Es war ein ruhiger und schöner Tag."
+},
+{
+"file": "audio/de/conrad/air-0.mp3",
+"voice": "de-DE-ConradNeural",
+"text": "Ich habe meinen Anschlussflug verpasst."
+},
+{
+"file": "audio/de/conrad/air-1.mp3",
+"voice": "de-DE-ConradNeural",
+"text": "Können Sie mich auf den nächsten Flug buchen?"
+},
+{
+"file": "audio/de/conrad/air-2.mp3",
+"voice": "de-DE-ConradNeural",
+"text": "Es gibt noch einen Platz um achtzehn Uhr."
+},
+{
+"file": "audio/de/conrad/air-3.mp3",
+"voice": "de-DE-ConradNeural",
+"text": "Wird mein Gepäck automatisch umgeladen?"
+},
+{
+"file": "audio/de/conrad/air-4.mp3",
+"voice": "de-DE-ConradNeural",
+"text": "Behalten Sie bitte Ihre Bordkarte."
+},
+{
+"file": "audio/de/conrad/air-5.mp3",
+"voice": "de-DE-ConradNeural",
+"text": "Jetzt habe ich Zeit zum Abendessen."
+},
+{
+"file": "audio/de/conrad/job-0.mp3",
+"voice": "de-DE-ConradNeural",
+"text": "Erzählen Sie mir etwas über sich."
+},
+{
+"file": "audio/de/conrad/job-1.mp3",
+"voice": "de-DE-ConradNeural",
+"text": "Ich arbeite seit sechs Jahren als Designerin."
+},
+{
+"file": "audio/de/conrad/job-2.mp3",
+"voice": "de-DE-ConradNeural",
+"text": "Warum möchten Sie bei uns arbeiten?"
+},
+{
+"file": "audio/de/conrad/job-3.mp3",
+"voice": "de-DE-ConradNeural",
+"text": "Ich entwickle gern nützliche Produkte."
+},
+{
+"file": "audio/de/conrad/job-4.mp3",
+"voice": "de-DE-ConradNeural",
+"text": "Was ist Ihre größte Schwäche?"
+},
+{
+"file": "audio/de/conrad/job-5.mp3",
+"voice": "de-DE-ConradNeural",
+"text": "Ich bin manchmal zu genau."
+},
+{
+"file": "audio/de/conrad/reno-0.mp3",
+"voice": "de-DE-ConradNeural",
+"text": "Wir renovieren endlich die Küche."
+},
+{
+"file": "audio/de/conrad/reno-1.mp3",
+"voice": "de-DE-ConradNeural",
+"text": "Zuerst müssen die alten Fliesen weg."
+},
+{
+"file": "audio/de/conrad/reno-2.mp3",
+"voice": "de-DE-ConradNeural",
+"text": "Was kostet die neue Spüle?"
+},
+{
+"file": "audio/de/conrad/reno-3.mp3",
+"voice": "de-DE-ConradNeural",
+"text": "Der Elektriker kommt am Dienstag."
+},
+{
+"file": "audio/de/conrad/reno-4.mp3",
+"voice": "de-DE-ConradNeural",
+"text": "Deck bitte den Boden ab, bevor du streichst."
+},
+{
+"file": "audio/de/conrad/reno-5.mp3",
+"voice": "de-DE-ConradNeural",
+"text": "Es hat zwei Wochen länger gedauert als geplant."
+},
+{
+"file": "audio/it/elsa/cafe-0.mp3",
+"voice": "it-IT-ElsaNeural",
+"text": "Buongiorno, un cappuccino, per favore."
+},
+{
+"file": "audio/it/elsa/cafe-1.mp3",
+"voice": "it-IT-ElsaNeural",
+"text": "Anche un cornetto?"
+},
+{
+"file": "audio/it/elsa/cafe-2.mp3",
+"voice": "it-IT-ElsaNeural",
+"text": "Sì, alla crema, grazie."
+},
+{
+"file": "audio/it/elsa/cafe-3.mp3",
+"voice": "it-IT-ElsaNeural",
+"text": "Si accomodi pure."
+},
+{
+"file": "audio/it/elsa/cafe-4.mp3",
+"voice": "it-IT-ElsaNeural",
+"text": "Quanto le devo?"
+},
+{
+"file": "audio/it/elsa/cafe-5.mp3",
+"voice": "it-IT-ElsaNeural",
+"text": "Sono tre euro."
+},
+{
+"file": "audio/it/elsa/shop-0.mp3",
+"voice": "it-IT-ElsaNeural",
+"text": "Dov'è il latte?"
+},
+{
+"file": "audio/it/elsa/shop-1.mp3",
+"voice": "it-IT-ElsaNeural",
+"text": "È nell'ultima corsia."
+},
+{
+"file": "audio/it/elsa/shop-2.mp3",
+"voice": "it-IT-ElsaNeural",
+"text": "Ha una borsa più grande?"
+},
+{
+"file": "audio/it/elsa/shop-3.mp3",
+"voice": "it-IT-ElsaNeural",
+"text": "Queste mele sono freschissime."
+},
+{
+"file": "audio/it/elsa/shop-4.mp3",
+"voice": "it-IT-ElsaNeural",
+"text": "Lo scontrino, per favore."
+},
+{
+"file": "audio/it/elsa/shop-5.mp3",
+"voice": "it-IT-ElsaNeural",
+"text": "Alla prossima settimana!"
+},
+{
+"file": "audio/it/elsa/office-0.mp3",
+"voice": "it-IT-ElsaNeural",
+"text": "Ho sbagliato piano."
+},
+{
+"file": "audio/it/elsa/office-1.mp3",
+"voice": "it-IT-ElsaNeural",
+"text": "Questo è il quinto, non il sesto."
+},
+{
+"file": "audio/it/elsa/office-2.mp3",
+"voice": "it-IT-ElsaNeural",
+"text": "Scusi, è il reparto marketing?"
+},
+{
+"file": "audio/it/elsa/office-3.mp3",
+"voice": "it-IT-ElsaNeural",
+"text": "No, si sono trasferiti la settimana scorsa."
+},
+{
+"file": "audio/it/elsa/office-4.mp3",
+"voice": "it-IT-ElsaNeural",
+"text": "Questa volta prendo le scale."
+},
+{
+"file": "audio/it/elsa/office-5.mp3",
+"voice": "it-IT-ElsaNeural",
+"text": "Buongiorno a tutti!"
+},
+{
+"file": "audio/it/elsa/roma-0.mp3",
+"voice": "it-IT-ElsaNeural",
+"text": "Scusi, come arrivo al Colosseo?"
+},
+{
+"file": "audio/it/elsa/roma-1.mp3",
+"voice": "it-IT-ElsaNeural",
+"text": "Prenda la metro B e scenda alla fermata Colosseo."
+},
+{
+"file": "audio/it/elsa/roma-2.mp3",
+"voice": "it-IT-ElsaNeural",
+"text": "È lontano a piedi?"
+},
+{
+"file": "audio/it/elsa/roma-3.mp3",
+"voice": "it-IT-ElsaNeural",
+"text": "Circa quindici minuti, sempre dritto."
+},
+{
+"file": "audio/it/elsa/roma-4.mp3",
+"voice": "it-IT-ElsaNeural",
+"text": "Grazie mille, è stato gentilissimo."
+},
+{
+"file": "audio/it/elsa/roma-5.mp3",
+"voice": "it-IT-ElsaNeural",
+"text": "Roma è bellissima di notte."
+},
+{
+"file": "audio/it/elsa/trattoria-0.mp3",
+"voice": "it-IT-ElsaNeural",
+"text": "Avete un tavolo per due?"
+},
+{
+"file": "audio/it/elsa/trattoria-1.mp3",
+"voice": "it-IT-ElsaNeural",
+"text": "Cosa ci consiglia oggi?"
+},
+{
+"file": "audio/it/elsa/trattoria-2.mp3",
+"voice": "it-IT-ElsaNeural",
+"text": "La carbonara è la nostra specialità."
+},
+{
+"file": "audio/it/elsa/trattoria-3.mp3",
+"voice": "it-IT-ElsaNeural",
+"text": "Allora due carbonare e un bicchiere di vino."
+},
+{
+"file": "audio/it/elsa/trattoria-4.mp3",
+"voice": "it-IT-ElsaNeural",
+"text": "Il conto, per favore."
+},
+{
+"file": "audio/it/elsa/trattoria-5.mp3",
+"voice": "it-IT-ElsaNeural",
+"text": "Era tutto buonissimo!"
+},
+{
+"file": "audio/it/elsa/doc-0.mp3",
+"voice": "it-IT-ElsaNeural",
+"text": "Ho mal di testa da lunedì."
+},
+{
+"file": "audio/it/elsa/doc-1.mp3",
+"voice": "it-IT-ElsaNeural",
+"text": "Ha la febbre?"
+},
+{
+"file": "audio/it/elsa/doc-2.mp3",
+"voice": "it-IT-ElsaNeural",
+"text": "Prenda una compressa dopo ogni pasto."
+},
+{
+"file": "audio/it/elsa/doc-3.mp3",
+"voice": "it-IT-ElsaNeural",
+"text": "Deve bere più acqua."
+},
+{
+"file": "audio/it/elsa/doc-4.mp3",
+"voice": "it-IT-ElsaNeural",
+"text": "Torni se peggiora."
+},
+{
+"file": "audio/it/elsa/doc-5.mp3",
+"voice": "it-IT-ElsaNeural",
+"text": "Grazie, mi sento già meglio."
+},
+{
+"file": "audio/it/elsa/home-0.mp3",
+"voice": "it-IT-ElsaNeural",
+"text": "Mia figlia vuole i pancake a colazione."
+},
+{
+"file": "audio/it/elsa/home-1.mp3",
+"voice": "it-IT-ElsaNeural",
+"text": "Il bambino dorme ancora."
+},
+{
+"file": "audio/it/elsa/home-2.mp3",
+"voice": "it-IT-ElsaNeural",
+"text": "Andiamo al parco dopo pranzo."
+},
+{
+"file": "audio/it/elsa/home-3.mp3",
+"voice": "it-IT-ElsaNeural",
+"text": "Non dimenticare il cappello."
+},
+{
+"file": "audio/it/elsa/home-4.mp3",
+"voice": "it-IT-ElsaNeural",
+"text": "Il gatto è di nuovo sul mio portatile."
+},
+{
+"file": "audio/it/elsa/home-5.mp3",
+"voice": "it-IT-ElsaNeural",
+"text": "È stata una giornata tranquilla e felice."
+},
+{
+"file": "audio/it/elsa/air-0.mp3",
+"voice": "it-IT-ElsaNeural",
+"text": "Ho perso il volo di coincidenza."
+},
+{
+"file": "audio/it/elsa/air-1.mp3",
+"voice": "it-IT-ElsaNeural",
+"text": "Può mettermi sul prossimo volo?"
+},
+{
+"file": "audio/it/elsa/air-2.mp3",
+"voice": "it-IT-ElsaNeural",
+"text": "C'è ancora un posto alle diciotto."
+},
+{
+"file": "audio/it/elsa/air-3.mp3",
+"voice": "it-IT-ElsaNeural",
+"text": "Il mio bagaglio arriverà con me?"
+},
+{
+"file": "audio/it/elsa/air-4.mp3",
+"voice": "it-IT-ElsaNeural",
+"text": "Tenga la carta d'imbarco, per favore."
+},
+{
+"file": "audio/it/elsa/air-5.mp3",
+"voice": "it-IT-ElsaNeural",
+"text": "Adesso ho tempo per cenare."
+},
+{
+"file": "audio/it/elsa/job-0.mp3",
+"voice": "it-IT-ElsaNeural",
+"text": "Mi parli un po' di sé."
+},
+{
+"file": "audio/it/elsa/job-1.mp3",
+"voice": "it-IT-ElsaNeural",
+"text": "Faccio la designer da sei anni."
+},
+{
+"file": "audio/it/elsa/job-2.mp3",
+"voice": "it-IT-ElsaNeural",
+"text": "Perché vuole lavorare con noi?"
+},
+{
+"file": "audio/it/elsa/job-3.mp3",
+"voice": "it-IT-ElsaNeural",
+"text": "Mi piace creare prodotti utili."
+},
+{
+"file": "audio/it/elsa/job-4.mp3",
+"voice": "it-IT-ElsaNeural",
+"text": "Qual è il suo più grande difetto?"
+},
+{
+"file": "audio/it/elsa/job-5.mp3",
+"voice": "it-IT-ElsaNeural",
+"text": "A volte sono troppo perfezionista."
+},
+{
+"file": "audio/it/elsa/reno-0.mp3",
+"voice": "it-IT-ElsaNeural",
+"text": "Finalmente stiamo rifacendo la cucina."
+},
+{
+"file": "audio/it/elsa/reno-1.mp3",
+"voice": "it-IT-ElsaNeural",
+"text": "Prima bisogna togliere le vecchie piastrelle."
+},
+{
+"file": "audio/it/elsa/reno-2.mp3",
+"voice": "it-IT-ElsaNeural",
+"text": "Quanto costa il lavandino nuovo?"
+},
+{
+"file": "audio/it/elsa/reno-3.mp3",
+"voice": "it-IT-ElsaNeural",
+"text": "L'elettricista arriva martedì."
+},
+{
+"file": "audio/it/elsa/reno-4.mp3",
+"voice": "it-IT-ElsaNeural",
+"text": "Copri il pavimento prima di dipingere."
+},
+{
+"file": "audio/it/elsa/reno-5.mp3",
+"voice": "it-IT-ElsaNeural",
+"text": "Ci sono volute due settimane in più del previsto."
+},
+{
+"file": "audio/it/diego/cafe-0.mp3",
+"voice": "it-IT-DiegoNeural",
+"text": "Buongiorno, un cappuccino, per favore."
+},
+{
+"file": "audio/it/diego/cafe-1.mp3",
+"voice": "it-IT-DiegoNeural",
+"text": "Anche un cornetto?"
+},
+{
+"file": "audio/it/diego/cafe-2.mp3",
+"voice": "it-IT-DiegoNeural",
+"text": "Sì, alla crema, grazie."
+},
+{
+"file": "audio/it/diego/cafe-3.mp3",
+"voice": "it-IT-DiegoNeural",
+"text": "Si accomodi pure."
+},
+{
+"file": "audio/it/diego/cafe-4.mp3",
+"voice": "it-IT-DiegoNeural",
+"text": "Quanto le devo?"
+},
+{
+"file": "audio/it/diego/cafe-5.mp3",
+"voice": "it-IT-DiegoNeural",
+"text": "Sono tre euro."
+},
+{
+"file": "audio/it/diego/shop-0.mp3",
+"voice": "it-IT-DiegoNeural",
+"text": "Dov'è il latte?"
+},
+{
+"file": "audio/it/diego/shop-1.mp3",
+"voice": "it-IT-DiegoNeural",
+"text": "È nell'ultima corsia."
+},
+{
+"file": "audio/it/diego/shop-2.mp3",
+"voice": "it-IT-DiegoNeural",
+"text": "Ha una borsa più grande?"
+},
+{
+"file": "audio/it/diego/shop-3.mp3",
+"voice": "it-IT-DiegoNeural",
+"text": "Queste mele sono freschissime."
+},
+{
+"file": "audio/it/diego/shop-4.mp3",
+"voice": "it-IT-DiegoNeural",
+"text": "Lo scontrino, per favore."
+},
+{
+"file": "audio/it/diego/shop-5.mp3",
+"voice": "it-IT-DiegoNeural",
+"text": "Alla prossima settimana!"
+},
+{
+"file": "audio/it/diego/office-0.mp3",
+"voice": "it-IT-DiegoNeural",
+"text": "Ho sbagliato piano."
+},
+{
+"file": "audio/it/diego/office-1.mp3",
+"voice": "it-IT-DiegoNeural",
+"text": "Questo è il quinto, non il sesto."
+},
+{
+"file": "audio/it/diego/office-2.mp3",
+"voice": "it-IT-DiegoNeural",
+"text": "Scusi, è il reparto marketing?"
+},
+{
+"file": "audio/it/diego/office-3.mp3",
+"voice": "it-IT-DiegoNeural",
+"text": "No, si sono trasferiti la settimana scorsa."
+},
+{
+"file": "audio/it/diego/office-4.mp3",
+"voice": "it-IT-DiegoNeural",
+"text": "Questa volta prendo le scale."
+},
+{
+"file": "audio/it/diego/office-5.mp3",
+"voice": "it-IT-DiegoNeural",
+"text": "Buongiorno a tutti!"
+},
+{
+"file": "audio/it/diego/roma-0.mp3",
+"voice": "it-IT-DiegoNeural",
+"text": "Scusi, come arrivo al Colosseo?"
+},
+{
+"file": "audio/it/diego/roma-1.mp3",
+"voice": "it-IT-DiegoNeural",
+"text": "Prenda la metro B e scenda alla fermata Colosseo."
+},
+{
+"file": "audio/it/diego/roma-2.mp3",
+"voice": "it-IT-DiegoNeural",
+"text": "È lontano a piedi?"
+},
+{
+"file": "audio/it/diego/roma-3.mp3",
+"voice": "it-IT-DiegoNeural",
+"text": "Circa quindici minuti, sempre dritto."
+},
+{
+"file": "audio/it/diego/roma-4.mp3",
+"voice": "it-IT-DiegoNeural",
+"text": "Grazie mille, è stato gentilissimo."
+},
+{
+"file": "audio/it/diego/roma-5.mp3",
+"voice": "it-IT-DiegoNeural",
+"text": "Roma è bellissima di notte."
+},
+{
+"file": "audio/it/diego/trattoria-0.mp3",
+"voice": "it-IT-DiegoNeural",
+"text": "Avete un tavolo per due?"
+},
+{
+"file": "audio/it/diego/trattoria-1.mp3",
+"voice": "it-IT-DiegoNeural",
+"text": "Cosa ci consiglia oggi?"
+},
+{
+"file": "audio/it/diego/trattoria-2.mp3",
+"voice": "it-IT-DiegoNeural",
+"text": "La carbonara è la nostra specialità."
+},
+{
+"file": "audio/it/diego/trattoria-3.mp3",
+"voice": "it-IT-DiegoNeural",
+"text": "Allora due carbonare e un bicchiere di vino."
+},
+{
+"file": "audio/it/diego/trattoria-4.mp3",
+"voice": "it-IT-DiegoNeural",
+"text": "Il conto, per favore."
+},
+{
+"file": "audio/it/diego/trattoria-5.mp3",
+"voice": "it-IT-DiegoNeural",
+"text": "Era tutto buonissimo!"
+},
+{
+"file": "audio/it/diego/doc-0.mp3",
+"voice": "it-IT-DiegoNeural",
+"text": "Ho mal di testa da lunedì."
+},
+{
+"file": "audio/it/diego/doc-1.mp3",
+"voice": "it-IT-DiegoNeural",
+"text": "Ha la febbre?"
+},
+{
+"file": "audio/it/diego/doc-2.mp3",
+"voice": "it-IT-DiegoNeural",
+"text": "Prenda una compressa dopo ogni pasto."
+},
+{
+"file": "audio/it/diego/doc-3.mp3",
+"voice": "it-IT-DiegoNeural",
+"text": "Deve bere più acqua."
+},
+{
+"file": "audio/it/diego/doc-4.mp3",
+"voice": "it-IT-DiegoNeural",
+"text": "Torni se peggiora."
+},
+{
+"file": "audio/it/diego/doc-5.mp3",
+"voice": "it-IT-DiegoNeural",
+"text": "Grazie, mi sento già meglio."
+},
+{
+"file": "audio/it/diego/home-0.mp3",
+"voice": "it-IT-DiegoNeural",
+"text": "Mia figlia vuole i pancake a colazione."
+},
+{
+"file": "audio/it/diego/home-1.mp3",
+"voice": "it-IT-DiegoNeural",
+"text": "Il bambino dorme ancora."
+},
+{
+"file": "audio/it/diego/home-2.mp3",
+"voice": "it-IT-DiegoNeural",
+"text": "Andiamo al parco dopo pranzo."
+},
+{
+"file": "audio/it/diego/home-3.mp3",
+"voice": "it-IT-DiegoNeural",
+"text": "Non dimenticare il cappello."
+},
+{
+"file": "audio/it/diego/home-4.mp3",
+"voice": "it-IT-DiegoNeural",
+"text": "Il gatto è di nuovo sul mio portatile."
+},
+{
+"file": "audio/it/diego/home-5.mp3",
+"voice": "it-IT-DiegoNeural",
+"text": "È stata una giornata tranquilla e felice."
+},
+{
+"file": "audio/it/diego/air-0.mp3",
+"voice": "it-IT-DiegoNeural",
+"text": "Ho perso il volo di coincidenza."
+},
+{
+"file": "audio/it/diego/air-1.mp3",
+"voice": "it-IT-DiegoNeural",
+"text": "Può mettermi sul prossimo volo?"
+},
+{
+"file": "audio/it/diego/air-2.mp3",
+"voice": "it-IT-DiegoNeural",
+"text": "C'è ancora un posto alle diciotto."
+},
+{
+"file": "audio/it/diego/air-3.mp3",
+"voice": "it-IT-DiegoNeural",
+"text": "Il mio bagaglio arriverà con me?"
+},
+{
+"file": "audio/it/diego/air-4.mp3",
+"voice": "it-IT-DiegoNeural",
+"text": "Tenga la carta d'imbarco, per favore."
+},
+{
+"file": "audio/it/diego/air-5.mp3",
+"voice": "it-IT-DiegoNeural",
+"text": "Adesso ho tempo per cenare."
+},
+{
+"file": "audio/it/diego/job-0.mp3",
+"voice": "it-IT-DiegoNeural",
+"text": "Mi parli un po' di sé."
+},
+{
+"file": "audio/it/diego/job-1.mp3",
+"voice": "it-IT-DiegoNeural",
+"text": "Faccio la designer da sei anni."
+},
+{
+"file": "audio/it/diego/job-2.mp3",
+"voice": "it-IT-DiegoNeural",
+"text": "Perché vuole lavorare con noi?"
+},
+{
+"file": "audio/it/diego/job-3.mp3",
+"voice": "it-IT-DiegoNeural",
+"text": "Mi piace creare prodotti utili."
+},
+{
+"file": "audio/it/diego/job-4.mp3",
+"voice": "it-IT-DiegoNeural",
+"text": "Qual è il suo più grande difetto?"
+},
+{
+"file": "audio/it/diego/job-5.mp3",
+"voice": "it-IT-DiegoNeural",
+"text": "A volte sono troppo perfezionista."
+},
+{
+"file": "audio/it/diego/reno-0.mp3",
+"voice": "it-IT-DiegoNeural",
+"text": "Finalmente stiamo rifacendo la cucina."
+},
+{
+"file": "audio/it/diego/reno-1.mp3",
+"voice": "it-IT-DiegoNeural",
+"text": "Prima bisogna togliere le vecchie piastrelle."
+},
+{
+"file": "audio/it/diego/reno-2.mp3",
+"voice": "it-IT-DiegoNeural",
+"text": "Quanto costa il lavandino nuovo?"
+},
+{
+"file": "audio/it/diego/reno-3.mp3",
+"voice": "it-IT-DiegoNeural",
+"text": "L'elettricista arriva martedì."
+},
+{
+"file": "audio/it/diego/reno-4.mp3",
+"voice": "it-IT-DiegoNeural",
+"text": "Copri il pavimento prima di dipingere."
+},
+{
+"file": "audio/it/diego/reno-5.mp3",
+"voice": "it-IT-DiegoNeural",
+"text": "Ci sono volute due settimane in più del previsto."
+},
+{
+"file": "audio/ru/svetlana/r1-0.mp3",
+"voice": "ru-RU-SvetlanaNeural",
+"text": "Мама мыла раму."
+},
+{
+"file": "audio/ru/svetlana/r1-1.mp3",
+"voice": "ru-RU-SvetlanaNeural",
+"text": "Дом стоит у реки."
+},
+{
+"file": "audio/ru/svetlana/r1-2.mp3",
+"voice": "ru-RU-SvetlanaNeural",
+"text": "Кот спит на окне."
+},
+{
+"file": "audio/ru/svetlana/r1-3.mp3",
+"voice": "ru-RU-SvetlanaNeural",
+"text": "Папа пьёт чай."
+},
+{
+"file": "audio/ru/svetlana/r1-4.mp3",
+"voice": "ru-RU-SvetlanaNeural",
+"text": "Мы идём в парк."
+},
+{
+"file": "audio/ru/svetlana/r1-5.mp3",
+"voice": "ru-RU-SvetlanaNeural",
+"text": "Я люблю печатать."
+},
+{
+"file": "audio/ru/svetlana/r2-0.mp3",
+"voice": "ru-RU-SvetlanaNeural",
+"text": "Доброе утро, солнышко!"
+},
+{
+"file": "audio/ru/svetlana/r2-1.mp3",
+"voice": "ru-RU-SvetlanaNeural",
+"text": "Пора вставать и умываться."
+},
+{
+"file": "audio/ru/svetlana/r2-2.mp3",
+"voice": "ru-RU-SvetlanaNeural",
+"text": "На завтрак будет каша."
+},
+{
+"file": "audio/ru/svetlana/r2-3.mp3",
+"voice": "ru-RU-SvetlanaNeural",
+"text": "Не забудь надеть шапку."
+},
+{
+"file": "audio/ru/svetlana/r2-4.mp3",
+"voice": "ru-RU-SvetlanaNeural",
+"text": "Мира идёт в детский сад."
+},
+{
+"file": "audio/ru/svetlana/r2-5.mp3",
+"voice": "ru-RU-SvetlanaNeural",
+"text": "Хорошего дня всем!"
+},
+{
+"file": "audio/ru/svetlana/r3-0.mp3",
+"voice": "ru-RU-SvetlanaNeural",
+"text": "Заказ нужно сделать к пятнице."
+},
+{
+"file": "audio/ru/svetlana/r3-1.mp3",
+"voice": "ru-RU-SvetlanaNeural",
+"text": "Фрезер уже режет новую табличку."
+},
+{
+"file": "audio/ru/svetlana/r3-2.mp3",
+"voice": "ru-RU-SvetlanaNeural",
+"text": "Проверь гравировку перед отправкой."
+},
+{
+"file": "audio/ru/svetlana/r3-3.mp3",
+"voice": "ru-RU-SvetlanaNeural",
+"text": "Клиент просит добавить свой логотип."
+},
+{
+"file": "audio/ru/svetlana/r3-4.mp3",
+"voice": "ru-RU-SvetlanaNeural",
+"text": "Упакуй кнопку в коробку с поролоном."
+},
+{
+"file": "audio/ru/svetlana/r3-5.mp3",
+"voice": "ru-RU-SvetlanaNeural",
+"text": "Отправляем курьером завтра утром."
+},
+{
+"file": "audio/ru/svetlana/r5-0.mp3",
+"voice": "ru-RU-SvetlanaNeural",
+"text": "Где здесь молоко и хлеб?"
+},
+{
+"file": "audio/ru/svetlana/r5-1.mp3",
+"voice": "ru-RU-SvetlanaNeural",
+"text": "Пакет нужен?"
+},
+{
+"file": "audio/ru/svetlana/r5-2.mp3",
+"voice": "ru-RU-SvetlanaNeural",
+"text": "Можно оплатить картой?"
+},
+{
+"file": "audio/ru/svetlana/r5-3.mp3",
+"voice": "ru-RU-SvetlanaNeural",
+"text": "Эти яблоки очень свежие."
+},
+{
+"file": "audio/ru/svetlana/r5-4.mp3",
+"voice": "ru-RU-SvetlanaNeural",
+"text": "Дайте, пожалуйста, чек."
+},
+{
+"file": "audio/ru/svetlana/r5-5.mp3",
+"voice": "ru-RU-SvetlanaNeural",
+"text": "Спасибо, до свидания!"
+},
+{
+"file": "audio/ru/svetlana/r4-0.mp3",
+"voice": "ru-RU-SvetlanaNeural",
+"text": "Сначала снимаем старую плитку."
+},
+{
+"file": "audio/ru/svetlana/r4-1.mp3",
+"voice": "ru-RU-SvetlanaNeural",
+"text": "Стены нужно выровнять и загрунтовать."
+},
+{
+"file": "audio/ru/svetlana/r4-2.mp3",
+"voice": "ru-RU-SvetlanaNeural",
+"text": "Электрик придёт во вторник."
+},
+{
+"file": "audio/ru/svetlana/r4-3.mp3",
+"voice": "ru-RU-SvetlanaNeural",
+"text": "Смета выросла из-за новой проводки."
+},
+{
+"file": "audio/ru/svetlana/r4-4.mp3",
+"voice": "ru-RU-SvetlanaNeural",
+"text": "Накройте пол перед покраской."
+},
+{
+"file": "audio/ru/svetlana/r4-5.mp3",
+"voice": "ru-RU-SvetlanaNeural",
+"text": "Работы закончим через две недели."
+},
+{
+"file": "audio/ru/svetlana/r6-0.mp3",
+"voice": "ru-RU-SvetlanaNeural",
+"text": "Тише едешь, дальше будешь."
+},
+{
+"file": "audio/ru/svetlana/r6-1.mp3",
+"voice": "ru-RU-SvetlanaNeural",
+"text": "Без труда не выловишь и рыбку из пруда."
+},
+{
+"file": "audio/ru/svetlana/r6-2.mp3",
+"voice": "ru-RU-SvetlanaNeural",
+"text": "Семь раз отмерь, один раз отрежь."
+},
+{
+"file": "audio/ru/svetlana/r6-3.mp3",
+"voice": "ru-RU-SvetlanaNeural",
+"text": "Делу время, потехе час."
+},
+{
+"file": "audio/ru/svetlana/r6-4.mp3",
+"voice": "ru-RU-SvetlanaNeural",
+"text": "Не откладывай на завтра то, что можно сделать сегодня."
+},
+{
+"file": "audio/ru/svetlana/r6-5.mp3",
+"voice": "ru-RU-SvetlanaNeural",
+"text": "Повторение — мать учения."
+},
+{
+"file": "audio/ru/svetlana/r7-0.mp3",
+"voice": "ru-RU-SvetlanaNeural",
+"text": "Шла Саша по шоссе и сосала сушку."
+},
+{
+"file": "audio/ru/svetlana/r7-1.mp3",
+"voice": "ru-RU-SvetlanaNeural",
+"text": "Карл у Клары украл кораллы."
+},
+{
+"file": "audio/ru/svetlana/r7-2.mp3",
+"voice": "ru-RU-SvetlanaNeural",
+"text": "От топота копыт пыль по полю летит."
+},
+{
+"file": "audio/ru/svetlana/r7-3.mp3",
+"voice": "ru-RU-SvetlanaNeural",
+"text": "Ехал Грека через реку."
+},
+{
+"file": "audio/ru/svetlana/r7-4.mp3",
+"voice": "ru-RU-SvetlanaNeural",
+"text": "На дворе трава, на траве дрова."
+},
+{
+"file": "audio/ru/svetlana/r7-5.mp3",
+"voice": "ru-RU-SvetlanaNeural",
+"text": "Сшит колпак не по-колпаковски."
+},
+{
+"file": "audio/ru/svetlana/r8-0.mp3",
+"voice": "ru-RU-SvetlanaNeural",
+"text": "Добрый день! Высылаю вам смету на ремонт."
+},
+{
+"file": "audio/ru/svetlana/r8-1.mp3",
+"voice": "ru-RU-SvetlanaNeural",
+"text": "Стоимость материалов указана отдельно."
+},
+{
+"file": "audio/ru/svetlana/r8-2.mp3",
+"voice": "ru-RU-SvetlanaNeural",
+"text": "Сроки зависят от поставки плитки."
+},
+{
+"file": "audio/ru/svetlana/r8-3.mp3",
+"voice": "ru-RU-SvetlanaNeural",
+"text": "Предоплата составляет тридцать процентов."
+},
+{
+"file": "audio/ru/svetlana/r8-4.mp3",
+"voice": "ru-RU-SvetlanaNeural",
+"text": "Готов ответить на любые вопросы."
+},
+{
+"file": "audio/ru/svetlana/r8-5.mp3",
+"voice": "ru-RU-SvetlanaNeural",
+"text": "С уважением, Тим."
+},
+{
+"file": "audio/ru/dmitry/r1-0.mp3",
+"voice": "ru-RU-DmitryNeural",
+"text": "Мама мыла раму."
+},
+{
+"file": "audio/ru/dmitry/r1-1.mp3",
+"voice": "ru-RU-DmitryNeural",
+"text": "Дом стоит у реки."
+},
+{
+"file": "audio/ru/dmitry/r1-2.mp3",
+"voice": "ru-RU-DmitryNeural",
+"text": "Кот спит на окне."
+},
+{
+"file": "audio/ru/dmitry/r1-3.mp3",
+"voice": "ru-RU-DmitryNeural",
+"text": "Папа пьёт чай."
+},
+{
+"file": "audio/ru/dmitry/r1-4.mp3",
+"voice": "ru-RU-DmitryNeural",
+"text": "Мы идём в парк."
+},
+{
+"file": "audio/ru/dmitry/r1-5.mp3",
+"voice": "ru-RU-DmitryNeural",
+"text": "Я люблю печатать."
+},
+{
+"file": "audio/ru/dmitry/r2-0.mp3",
+"voice": "ru-RU-DmitryNeural",
+"text": "Доброе утро, солнышко!"
+},
+{
+"file": "audio/ru/dmitry/r2-1.mp3",
+"voice": "ru-RU-DmitryNeural",
+"text": "Пора вставать и умываться."
+},
+{
+"file": "audio/ru/dmitry/r2-2.mp3",
+"voice": "ru-RU-DmitryNeural",
+"text": "На завтрак будет каша."
+},
+{
+"file": "audio/ru/dmitry/r2-3.mp3",
+"voice": "ru-RU-DmitryNeural",
+"text": "Не забудь надеть шапку."
+},
+{
+"file": "audio/ru/dmitry/r2-4.mp3",
+"voice": "ru-RU-DmitryNeural",
+"text": "Мира идёт в детский сад."
+},
+{
+"file": "audio/ru/dmitry/r2-5.mp3",
+"voice": "ru-RU-DmitryNeural",
+"text": "Хорошего дня всем!"
+},
+{
+"file": "audio/ru/dmitry/r3-0.mp3",
+"voice": "ru-RU-DmitryNeural",
+"text": "Заказ нужно сделать к пятнице."
+},
+{
+"file": "audio/ru/dmitry/r3-1.mp3",
+"voice": "ru-RU-DmitryNeural",
+"text": "Фрезер уже режет новую табличку."
+},
+{
+"file": "audio/ru/dmitry/r3-2.mp3",
+"voice": "ru-RU-DmitryNeural",
+"text": "Проверь гравировку перед отправкой."
+},
+{
+"file": "audio/ru/dmitry/r3-3.mp3",
+"voice": "ru-RU-DmitryNeural",
+"text": "Клиент просит добавить свой логотип."
+},
+{
+"file": "audio/ru/dmitry/r3-4.mp3",
+"voice": "ru-RU-DmitryNeural",
+"text": "Упакуй кнопку в коробку с поролоном."
+},
+{
+"file": "audio/ru/dmitry/r3-5.mp3",
+"voice": "ru-RU-DmitryNeural",
+"text": "Отправляем курьером завтра утром."
+},
+{
+"file": "audio/ru/dmitry/r5-0.mp3",
+"voice": "ru-RU-DmitryNeural",
+"text": "Где здесь молоко и хлеб?"
+},
+{
+"file": "audio/ru/dmitry/r5-1.mp3",
+"voice": "ru-RU-DmitryNeural",
+"text": "Пакет нужен?"
+},
+{
+"file": "audio/ru/dmitry/r5-2.mp3",
+"voice": "ru-RU-DmitryNeural",
+"text": "Можно оплатить картой?"
+},
+{
+"file": "audio/ru/dmitry/r5-3.mp3",
+"voice": "ru-RU-DmitryNeural",
+"text": "Эти яблоки очень свежие."
+},
+{
+"file": "audio/ru/dmitry/r5-4.mp3",
+"voice": "ru-RU-DmitryNeural",
+"text": "Дайте, пожалуйста, чек."
+},
+{
+"file": "audio/ru/dmitry/r5-5.mp3",
+"voice": "ru-RU-DmitryNeural",
+"text": "Спасибо, до свидания!"
+},
+{
+"file": "audio/ru/dmitry/r4-0.mp3",
+"voice": "ru-RU-DmitryNeural",
+"text": "Сначала снимаем старую плитку."
+},
+{
+"file": "audio/ru/dmitry/r4-1.mp3",
+"voice": "ru-RU-DmitryNeural",
+"text": "Стены нужно выровнять и загрунтовать."
+},
+{
+"file": "audio/ru/dmitry/r4-2.mp3",
+"voice": "ru-RU-DmitryNeural",
+"text": "Электрик придёт во вторник."
+},
+{
+"file": "audio/ru/dmitry/r4-3.mp3",
+"voice": "ru-RU-DmitryNeural",
+"text": "Смета выросла из-за новой проводки."
+},
+{
+"file": "audio/ru/dmitry/r4-4.mp3",
+"voice": "ru-RU-DmitryNeural",
+"text": "Накройте пол перед покраской."
+},
+{
+"file": "audio/ru/dmitry/r4-5.mp3",
+"voice": "ru-RU-DmitryNeural",
+"text": "Работы закончим через две недели."
+},
+{
+"file": "audio/ru/dmitry/r6-0.mp3",
+"voice": "ru-RU-DmitryNeural",
+"text": "Тише едешь, дальше будешь."
+},
+{
+"file": "audio/ru/dmitry/r6-1.mp3",
+"voice": "ru-RU-DmitryNeural",
+"text": "Без труда не выловишь и рыбку из пруда."
+},
+{
+"file": "audio/ru/dmitry/r6-2.mp3",
+"voice": "ru-RU-DmitryNeural",
+"text": "Семь раз отмерь, один раз отрежь."
+},
+{
+"file": "audio/ru/dmitry/r6-3.mp3",
+"voice": "ru-RU-DmitryNeural",
+"text": "Делу время, потехе час."
+},
+{
+"file": "audio/ru/dmitry/r6-4.mp3",
+"voice": "ru-RU-DmitryNeural",
+"text": "Не откладывай на завтра то, что можно сделать сегодня."
+},
+{
+"file": "audio/ru/dmitry/r6-5.mp3",
+"voice": "ru-RU-DmitryNeural",
+"text": "Повторение — мать учения."
+},
+{
+"file": "audio/ru/dmitry/r7-0.mp3",
+"voice": "ru-RU-DmitryNeural",
+"text": "Шла Саша по шоссе и сосала сушку."
+},
+{
+"file": "audio/ru/dmitry/r7-1.mp3",
+"voice": "ru-RU-DmitryNeural",
+"text": "Карл у Клары украл кораллы."
+},
+{
+"file": "audio/ru/dmitry/r7-2.mp3",
+"voice": "ru-RU-DmitryNeural",
+"text": "От топота копыт пыль по полю летит."
+},
+{
+"file": "audio/ru/dmitry/r7-3.mp3",
+"voice": "ru-RU-DmitryNeural",
+"text": "Ехал Грека через реку."
+},
+{
+"file": "audio/ru/dmitry/r7-4.mp3",
+"voice": "ru-RU-DmitryNeural",
+"text": "На дворе трава, на траве дрова."
+},
+{
+"file": "audio/ru/dmitry/r7-5.mp3",
+"voice": "ru-RU-DmitryNeural",
+"text": "Сшит колпак не по-колпаковски."
+},
+{
+"file": "audio/ru/dmitry/r8-0.mp3",
+"voice": "ru-RU-DmitryNeural",
+"text": "Добрый день! Высылаю вам смету на ремонт."
+},
+{
+"file": "audio/ru/dmitry/r8-1.mp3",
+"voice": "ru-RU-DmitryNeural",
+"text": "Стоимость материалов указана отдельно."
+},
+{
+"file": "audio/ru/dmitry/r8-2.mp3",
+"voice": "ru-RU-DmitryNeural",
+"text": "Сроки зависят от поставки плитки."
+},
+{
+"file": "audio/ru/dmitry/r8-3.mp3",
+"voice": "ru-RU-DmitryNeural",
+"text": "Предоплата составляет тридцать процентов."
+},
+{
+"file": "audio/ru/dmitry/r8-4.mp3",
+"voice": "ru-RU-DmitryNeural",
+"text": "Готов ответить на любые вопросы."
+},
+{
+"file": "audio/ru/dmitry/r8-5.mp3",
+"voice": "ru-RU-DmitryNeural",
+"text": "С уважением, Тим."
+}
+]
